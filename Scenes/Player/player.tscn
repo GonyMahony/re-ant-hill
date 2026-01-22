@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3 uid="uid://ynid5vi3tdfn"]
+
+[ext_resource type="Script" uid="uid://0vgtd5uunbou" path="res://Scenes/Player/player.gd" id="1_3wt13"]
+[ext_resource type="Resource" uid="uid://d1jnbv0jjswhg" path="res://assets/music_parameters.tres" id="2_mtuoh"]
+[ext_resource type="Script" uid="uid://bb424rwrtj7x0" path="res://Scripts/character_ani.gd" id="3_mtuoh"]
+[ext_resource type="PackedScene" uid="uid://cc6axiyv65jul" path="res://Scenes/character_ani.tscn" id="3_xpcdj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a3d8c"]
+size = Vector2(24.056602, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mtuoh"]
+size = Vector2(14.355278, 4.3259544)
+
+[node name="player" type="CharacterBody2D"]
+motion_mode = 1
+script = ExtResource("1_3wt13")
+damage = 3
+audio_stuff = ExtResource("2_mtuoh")
+invincible_time = 0.7
+speed = 600
+attack_speed_down = 0.4
+knockback_power = 2215
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-5.9999995, 137)
+scale = Vector2(2.12, 1)
+shape = SubResource("RectangleShape2D_a3d8c")
+
+[node name="HurtBox" type="Area2D" parent="."]
+position = Vector2(4, 61)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(-11, 8)
+scale = Vector2(3.630017, 10.968082)
+shape = SubResource("RectangleShape2D_mtuoh")
+
+[node name="CharacterAni" parent="." instance=ExtResource("3_xpcdj")]
+script = ExtResource("3_mtuoh")
+
+[node name="timers" type="Node" parent="."]
+
+[node name="AttackCooldown" type="Timer" parent="timers"]
+wait_time = 0.5
+one_shot = true
+
+[node name="DashCooldown" type="Timer" parent="timers"]
+wait_time = 0.5
+one_shot = true
+
+[node name="HurtTimer" type="Timer" parent="timers"]
+wait_time = 0.7
+one_shot = true
+
+[node name="ReviveTimer" type="Timer" parent="timers"]
+one_shot = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+
+[connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_area_entered"]
+[connection signal="animation_done" from="CharacterAni" to="." method="_on_animation_done"]
+[connection signal="timeout" from="timers/AttackCooldown" to="." method="_on_attack_cooldown_timeout"]
+[connection signal="timeout" from="timers/DashCooldown" to="." method="_on_dash_cooldown_timeout"]
+[connection signal="timeout" from="timers/DashCooldown" to="." method="_on_attack_cooldown_timeout"]
+[connection signal="timeout" from="timers/ReviveTimer" to="." method="_on_revive_timer_timeout"]

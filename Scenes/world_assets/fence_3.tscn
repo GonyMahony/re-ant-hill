@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdkykbdjmicpb"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_k44b7"]
+
+[node name="fence3" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(-7, -31)
+texture = ExtResource("1_k44b7")
+region_enabled = true
+region_rect = Rect2(835.2633, 1673.974, 41.052734, 94.42114)

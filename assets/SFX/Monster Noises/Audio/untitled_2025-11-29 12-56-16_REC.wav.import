@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://r607b73cwokk"
+path="res://.godot/imported/untitled_2025-11-29 12-56-16_REC.wav-334f7027ac11db2b45954a4b236ae4da.sample"
+
+[deps]
+
+source_file="res://assets/SFX/Monster Noises/Audio/untitled_2025-11-29 12-56-16_REC.wav"
+dest_files=["res://.godot/imported/untitled_2025-11-29 12-56-16_REC.wav-334f7027ac11db2b45954a4b236ae4da.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

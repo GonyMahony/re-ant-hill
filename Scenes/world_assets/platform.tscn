@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://gsdtm0giuoho"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_5cfss"]
+
+[node name="platform" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(0, -21)
+texture = ExtResource("1_5cfss")
+region_enabled = true
+region_rect = Rect2(745.63684, 216.0315, 248.69763, 165.92902)

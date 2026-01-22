@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://unlcaj34vkis"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_ykbp1"]
+
+[node name="plant5" type="Node2D"]
+
+[node name="a" type="Sprite2D" parent="."]
+texture = ExtResource("1_ykbp1")
+region_enabled = true
+region_rect = Rect2(389.8683, 2522.7346, 99.7337, 75.53369)

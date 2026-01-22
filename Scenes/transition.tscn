@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxpj18jnvubla"]
+
+[ext_resource type="Script" uid="uid://uowidlm7cerj" path="res://Scripts/color_rect.gd" id="1_6kqla"]
+
+[node name="ColorRect" type="ColorRect"]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_6kqla")

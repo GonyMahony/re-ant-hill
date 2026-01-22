@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://clsensps72gx7"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_wgclu"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_wgclu"]
+points = PackedVector2Array(-62, -13, 1, 20, 61, -25, 64, -93, 8, -129, -60, -91)
+
+[node name="cube1" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(0, -54)
+texture = ExtResource("1_wgclu")
+region_enabled = true
+region_rect = Rect2(1634.7416, 517.3197, 181.26746, 193.38867)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("ConvexPolygonShape2D_wgclu")

@@ -1,0 +1,140 @@
+[gd_scene load_steps=15 format=3 uid="uid://d3ir376df04gd"]
+
+[ext_resource type="Script" uid="uid://b5fav3r75k1a0" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://dl10vx8sp4v4p" path="res://Scenes/world.tscn" id="4_21xkr"]
+[ext_resource type="PackedScene" uid="uid://ynid5vi3tdfn" path="res://Scenes/Player/player.tscn" id="4_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://csxpqefn0q6h1" path="res://Scenes/hud.tscn" id="4_kry3j"]
+[ext_resource type="Texture2D" uid="uid://bs7donwlccsrv" path="res://assets/character/particle.png" id="5_kry3j"]
+[ext_resource type="Script" uid="uid://vwmflbsatxm2" path="res://Scenes/game_over_effect.gd" id="6_6bp64"]
+[ext_resource type="Shader" uid="uid://b71w8ocbhaqu5" path="res://assets/materials/game_over_shader.gdshader" id="7_344ge"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8gbba"]
+size = Vector2(88, 20)
+
+[sub_resource type="Gradient" id="Gradient_21xkr"]
+offsets = PackedFloat32Array(0, 0.12548512, 0.33117723, 0.8214748)
+colors = PackedColorArray(1, 1, 1, 1, 0.6259816, 0.6149138, 1, 1, 0.37525293, 0.10673136, 0.15659419, 1, 0.015492093, 0.0044063404, 0.006464897, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_6bp64"]
+gradient = SubResource("Gradient_21xkr")
+
+[sub_resource type="Curve" id="Curve_344ge"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9974969, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ynf5e"]
+curve = SubResource("Curve_344ge")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hptm8"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 180.0
+initial_velocity_min = 256.50998
+initial_velocity_max = 456.50998
+angular_velocity_min = -200.00002
+angular_velocity_max = 199.99998
+orbit_velocity_min = -1.5
+orbit_velocity_max = 1.5000001
+radial_velocity_min = 13.539977
+radial_velocity_max = 276.81998
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_ynf5e")
+color = Color(0.85835797, 0.8364091, 0.93417853, 1)
+color_ramp = SubResource("GradientTexture1D_6bp64")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6bp64"]
+shader = ExtResource("7_344ge")
+shader_parameter/fade = 0.0
+
+[node name="MainLevel" type="Node2D"]
+script = ExtResource("1_8gbba")
+
+[node name="World" parent="." instance=ExtResource("4_21xkr")]
+position = Vector2(-1850, 2460)
+
+[node name="Hud" parent="." instance=ExtResource("4_kry3j")]
+
+[node name="Colliders" type="Node" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1724, 3167)
+scale = Vector2(3, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D"]
+scale = Vector2(3, 1)
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1340.0001, 3018.0002)
+rotation = 1.5865043
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D2"]
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1727, 2875)
+scale = Vector2(3, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D3"]
+scale = Vector2(3, 1)
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Colliders"]
+position = Vector2(2111, 3021)
+rotation = 1.5865043
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D4"]
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="player" parent="." instance=ExtResource("4_jjvhh")]
+z_index = 1
+y_sort_enabled = false
+position = Vector2(1500, 3000)
+attack_duration = 0.5
+max_health = 1
+knockback_power = 2505
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+
+[node name="Test_Timer" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+z_index = 10
+z_as_relative = false
+position = Vector2(1928, 2500)
+emitting = false
+amount = 400
+texture = ExtResource("5_kry3j")
+lifetime = 1.5
+one_shot = true
+explosiveness = 0.6
+randomness = 0.25
+process_material = SubResource("ParticleProcessMaterial_hptm8")
+
+[node name="GameOverEffect" type="CanvasLayer" parent="."]
+script = ExtResource("6_6bp64")
+
+[node name="ColorRect" type="ColorRect" parent="GameOverEffect"]
+material = SubResource("ShaderMaterial_6bp64")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[connection signal="died" from="player" to="." method="_on_player_died"]
+[connection signal="health_change" from="player" to="Hud" method="_on_player_health_change"]
+[connection signal="timeout" from="Test_Timer" to="." method="_on_test_timer_timeout"]

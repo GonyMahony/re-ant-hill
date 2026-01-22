@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dnpe1cna6bpuc"
+path="res://.godot/imported/actual splash.mp3-78c7f8010cc75c8d6d2402f14c15dfc7.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX/player noises/actual splash.mp3"
+dest_files=["res://.godot/imported/actual splash.mp3-78c7f8010cc75c8d6d2402f14c15dfc7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

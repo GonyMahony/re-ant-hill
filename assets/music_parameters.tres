@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="music_parameters" load_steps=11 format=3 uid="uid://d1jnbv0jjswhg"]
+
+[ext_resource type="AudioStream" uid="uid://b0svmtejqxyyu" path="res://assets/Music/GamOver.wav" id="1_38nbg"]
+[ext_resource type="AudioStream" uid="uid://c4w3qhpi4qgax" path="res://assets/SFX/player noises/attack_blub_voice.wav" id="2_xd2ox"]
+[ext_resource type="AudioStream" uid="uid://dq0h3gja8ecnw" path="res://assets/SFX/player noises/attack_blub_voice_2.wav" id="3_ykhfh"]
+[ext_resource type="AudioStream" uid="uid://c7ua4k3wo72jw" path="res://assets/SFX/player noises/attack_blub.wav" id="4_iumyu"]
+[ext_resource type="AudioStream" uid="uid://b78iydapdy3hq" path="res://assets/SFX/player noises/attack_blub_2.wav" id="5_oerw8"]
+[ext_resource type="AudioStream" uid="uid://dqag7f3xtt0vh" path="res://assets/SFX/player noises/died.wav" id="6_xxkqt"]
+[ext_resource type="AudioStream" uid="uid://c50w5y5k8uame" path="res://assets/SFX/player noises/Autsch.wav" id="7_m0j1t"]
+[ext_resource type="AudioStream" uid="uid://dgsw4j5y40ypn" path="res://assets/SFX/player noises/wahahuu.wav" id="8_gcqws"]
+[ext_resource type="AudioStream" uid="uid://bt5rkh0xi6p55" path="res://assets/SFX/player noises/steps.wav" id="9_537ql"]
+
+[sub_resource type="GDScript" id="GDScript_mu0jb"]
+script/source = "class_name music_parameters
+extends Resource
+
+#
+@export var volume_music: float
+@export var volume_SFX: float
+@export_category(\"player\")
+@export var game_over_music = preload(\"res://assets/Music/GamOver.wav\")
+@export var sound_attack_1 = preload(\"res://assets/SFX/player noises/attack_blub_voice.wav\") 
+@export var sound_attack_2 = preload(\"res://assets/SFX/player noises/attack_blub_voice_2.wav\") 
+@export var sound_attack_3 = preload(\"res://assets/SFX/player noises/attack_blub.wav\")
+@export var sound_attack_4 = preload(\"res://assets/SFX/player noises/attack_blub_2.wav\")
+@export var sound_steps = preload(\"res://assets/SFX/player noises/steps.wav\")
+@export var sound_died = preload(\"res://assets/SFX/player noises/died.wav\")
+@export var sound_hit = preload(\"res://assets/SFX/player noises/Autsch.wav\")
+@export var sound_joy = preload(\"res://assets/SFX/player noises/wahahuu.wav\")
+"
+
+[resource]
+script = SubResource("GDScript_mu0jb")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cihd0o1me3biw"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 12 Famicase (Demo).mp3-f4989dc0a84f65bd31d4707746e06b97.mp3str"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/mp3/Disasterpeace - Paradise Marsh - 12 Famicase (Demo).mp3"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 12 Famicase (Demo).mp3-f4989dc0a84f65bd31d4707746e06b97.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

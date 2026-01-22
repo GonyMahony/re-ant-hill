@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cu4cadt805kqr"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 03 Falling to Earth.mp3-3f70f7cb05047b345f239af9225604ab.mp3str"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/mp3/Disasterpeace - Paradise Marsh - 03 Falling to Earth.mp3"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 03 Falling to Earth.mp3-3f70f7cb05047b345f239af9225604ab.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

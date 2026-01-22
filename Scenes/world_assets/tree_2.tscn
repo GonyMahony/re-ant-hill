@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://dwdwngjo27lwm"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_mbdds"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mbdds"]
+radius = 80.0
+height = 246.0
+
+[node name="tree2" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(-5, -117)
+texture = ExtResource("1_mbdds")
+region_enabled = true
+region_rect = Rect2(1363.3644, 1095.7273, 334.54626, 399.0918)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(4, -105)
+shape = SubResource("CapsuleShape2D_mbdds")

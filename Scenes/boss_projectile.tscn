@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dwg0aeureharl"]
+
+[ext_resource type="Script" uid="uid://drj1r2uwbejka" path="res://Scripts/boss_projectile.gd" id="1_5ata3"]
+[ext_resource type="Texture2D" uid="uid://cuvf0la48ysia" path="res://assets/character/things.png" id="2_5ata3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ib4v"]
+size = Vector2(21, 17.25)
+
+[node name="BossProjectile" type="Node2D"]
+script = ExtResource("1_5ata3")
+
+[node name="ProjectileArea" type="Area2D" parent="."]
+
+[node name="projectile" type="Sprite2D" parent="ProjectileArea"]
+texture = ExtResource("2_5ata3")
+region_enabled = true
+region_rect = Rect2(783.79016, 152.23572, 59.091553, 50.40164)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ProjectileArea"]
+position = Vector2(2, 0.75)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_4ib4v")
+
+[connection signal="body_entered" from="ProjectileArea" to="." method="_on_area_2d_body_entered"]

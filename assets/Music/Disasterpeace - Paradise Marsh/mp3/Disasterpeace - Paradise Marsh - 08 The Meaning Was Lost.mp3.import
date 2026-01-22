@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://deq4aotqkopy5"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 08 The Meaning Was Lost.mp3-702aaa33a7da8f674092dd3dc63edc8e.mp3str"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/mp3/Disasterpeace - Paradise Marsh - 08 The Meaning Was Lost.mp3"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 08 The Meaning Was Lost.mp3-702aaa33a7da8f674092dd3dc63edc8e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,59 @@
+[gd_scene load_steps=4 format=3 uid="uid://dfvmvi02gm0et"]
+
+[ext_resource type="PackedScene" uid="uid://cud3luyhvvw4c" path="res://Scenes/Player/player_test.tscn" id="1_jbpi6"]
+[ext_resource type="PackedScene" uid="uid://c7tucv06dir7p" path="res://Scenes/enemy.tscn" id="2_vwb2u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jbpi6"]
+size = Vector2(88, 20)
+
+[node name="test" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("1_jbpi6")]
+position = Vector2(156, 244)
+
+[node name="Enemy" parent="." instance=ExtResource("2_vwb2u")]
+position = Vector2(1483, 822)
+
+[node name="Colliders" type="Node" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Colliders"]
+position = Vector2(990, 1015)
+scale = Vector2(7.7414227, 1.0103108)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D"]
+scale = Vector2(3, 1)
+shape = SubResource("RectangleShape2D_jbpi6")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Colliders"]
+position = Vector2(117, 541)
+rotation = 1.5707964
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D2"]
+scale = Vector2(4.3600006, 1)
+shape = SubResource("RectangleShape2D_jbpi6")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1002, 53)
+scale = Vector2(3, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D3"]
+scale = Vector2(8.293333, 1)
+shape = SubResource("RectangleShape2D_jbpi6")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1873, 472.00006)
+rotation = 1.5707964
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D4"]
+scale = Vector2(5.144828, 1.0652173)
+shape = SubResource("RectangleShape2D_jbpi6")

@@ -1,0 +1,65 @@
+[gd_scene load_steps=8 format=3 uid="uid://c7tucv06dir7p"]
+
+[ext_resource type="Script" uid="uid://bmj2amobm34wx" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="PackedScene" uid="uid://0ir4n437vyds" path="res://Scenes/enemy_ani.tscn" id="2_afpow"]
+[ext_resource type="AudioStream" uid="uid://cnfjjhtfw1018" path="res://assets/SFX/monster_noise_2.wav" id="3_afpow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_287tu"]
+size = Vector2(26.28183, 36.243298)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_afpow"]
+size = Vector2(26.464682, 36.244934)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1f0kj"]
+radius = 16.257545
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_afpow"]
+radius = 12.814572
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_mask = 3
+script = ExtResource("1_1f0kj")
+max_health = 3
+
+[node name="EnemyAni" parent="." instance=ExtResource("2_afpow")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2.5)
+scale = Vector2(5.4790707, 4.4422)
+shape = SubResource("RectangleShape2D_287tu")
+
+[node name="HitBox" type="Area2D" parent="."]
+position = Vector2(0, 15)
+
+[node name="HitBoxShape" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(-0.50000095, -12.5)
+scale = Vector2(5.479, 4.442)
+shape = SubResource("RectangleShape2D_afpow")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+visible = false
+scale = Vector2(35, 35)
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+shape = SubResource("CircleShape2D_1f0kj")
+
+[node name="RecognitionArea" type="Area2D" parent="."]
+visible = false
+scale = Vector2(70, 70)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RecognitionArea"]
+shape = SubResource("CircleShape2D_afpow")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_afpow")
+
+[node name="death_timer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="body_exited" from="RecognitionArea" to="." method="_on_recognition_area_body_exited"]
+[connection signal="finished" from="AudioStreamPlayer2D" to="." method="_on_audio_stream_player_2d_finished"]
+[connection signal="timeout" from="death_timer" to="." method="_on_death_timer_timeout"]

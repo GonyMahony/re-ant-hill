@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdyyvqjblpt2b"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_25vkg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_25vkg"]
+radius = 36.138622
+
+[node name="bush3" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(0, -39)
+texture = ExtResource("1_25vkg")
+region_enabled = true
+region_rect = Rect2(2105.7532, 1305.8754, 142.81226, 116.84631)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(1, -34)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("CircleShape2D_25vkg")

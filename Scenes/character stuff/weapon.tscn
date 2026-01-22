@@ -1,0 +1,34 @@
+[gd_scene load_steps=3 format=3 uid="uid://crsurowwgc1cb"]
+
+[ext_resource type="Texture2D" uid="uid://dmjjhbcuntjh6" path="res://assets/character/character sheet.png" id="1_4irv1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4irv1"]
+size = Vector2(20, 29.152794)
+
+[node name="Weapon" type="Node2D"]
+scale = Vector2(0.8, 0.8)
+
+[node name="handle" type="Sprite2D" parent="."]
+position = Vector2(0, 2.2500076)
+texture = ExtResource("1_4irv1")
+region_enabled = true
+region_rect = Rect2(232.06079, 109.77284, 38.83438, 212.26106)
+
+[node name="tip" type="Sprite2D" parent="."]
+position = Vector2(0, -118.74999)
+texture = ExtResource("1_4irv1")
+region_enabled = true
+region_rect = Rect2(80.34654, 50.237926, 58.34694, 85.36659)
+
+[node name="color" type="Sprite2D" parent="."]
+position = Vector2(-2, -133.75)
+texture = ExtResource("1_4irv1")
+region_enabled = true
+region_rect = Rect2(162.4827, 48.606377, 49.506317, 60.566246)
+
+[node name="Brush" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Brush"]
+position = Vector2(0, -47.722908)
+scale = Vector2(3.5376453, 10.53258)
+shape = SubResource("RectangleShape2D_4irv1")

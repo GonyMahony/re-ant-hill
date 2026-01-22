@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bw34wvee7p3qg"
+path="res://.godot/imported/died_dead.mp3-2a00456cc9cef2ce486abaefc6ea8ad2.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX/player noises/died_dead.mp3"
+dest_files=["res://.godot/imported/died_dead.mp3-2a00456cc9cef2ce486abaefc6ea8ad2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

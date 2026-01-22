@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://bedadj7jnw1qi"]
+
+[ext_resource type="Script" uid="uid://cd3w1yyye4qg7" path="res://Scripts/hud.gd" id="1_67ipn"]
+[ext_resource type="Texture2D" uid="uid://bon6al8tbhuwj" path="res://assets/character/heart_full.png" id="2_r2u06"]
+
+[node name="Hud" type="CanvasLayer"]
+script = ExtResource("1_67ipn")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+z_index = 1
+custom_minimum_size = Vector2(200, 50)
+offset_left = 81.0
+offset_top = 67.0
+offset_right = 401.0
+offset_bottom = 117.0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3
+
+[node name="TextureRect4" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3
+
+[node name="TextureRect5" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3
+
+[node name="TextureRect6" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_r2u06")
+expand_mode = 3

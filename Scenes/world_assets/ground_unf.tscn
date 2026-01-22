@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bgtv8qhg6cuw2"]
+
+[ext_resource type="Texture2D" uid="uid://dfhjifs7ncqg1" path="res://assets/world/assets_unfinished.png" id="1_jcncu"]
+
+[node name="groundUnf" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_jcncu")
+region_enabled = true
+region_rect = Rect2(1302.0785, 138.00848, 652.0133, 387.49896)

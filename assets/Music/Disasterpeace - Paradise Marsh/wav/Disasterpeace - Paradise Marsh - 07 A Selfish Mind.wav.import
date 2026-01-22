@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b5khqje5yyc0k"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 07 A Selfish Mind.wav-b3bb4f0914d7ae4078fdbf897d8bf648.sample"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/wav/Disasterpeace - Paradise Marsh - 07 A Selfish Mind.wav"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 07 A Selfish Mind.wav-b3bb4f0914d7ae4078fdbf897d8bf648.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

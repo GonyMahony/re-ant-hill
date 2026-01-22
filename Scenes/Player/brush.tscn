@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cr7txop8nki6d"]
+
+[ext_resource type="Texture2D" uid="uid://dx4vucadbuqwu" path="res://Scenes/Player/brush.png" id="1_lov7n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lov7n"]
+size = Vector2(22.483418, 49.502815)
+
+[node name="Brush" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.13873616, 0.016008466)
+rotation = 0.003257215
+scale = Vector2(0.6287862, 1.06033)
+shape = SubResource("RectangleShape2D_lov7n")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-0.42274284, -0.42292786)
+rotation = -0.78552973
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_lov7n")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

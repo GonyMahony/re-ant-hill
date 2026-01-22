@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://wk080y3h34tv"
+path="res://.godot/imported/spljuoosh.mp3-75a35023dece1a01df791991eacbad21.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX/player noises/spljuoosh.mp3"
+dest_files=["res://.godot/imported/spljuoosh.mp3-75a35023dece1a01df791991eacbad21.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

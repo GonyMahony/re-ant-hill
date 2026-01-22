@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3 uid="uid://cxdi8sfxhybnq"]
+
+[ext_resource type="Script" uid="uid://b6nna0aexiv7e" path="res://poem_scene.gd" id="1_4kpku"]
+[ext_resource type="Texture2D" uid="uid://b37k326we85pa" path="res://d0534d652f12098afd2f48d27c950bf4-1956192764.png" id="1_f17fd"]
+[ext_resource type="Texture2D" uid="uid://bqcljpdpt16v6" path="res://icons8-button-100.png" id="2_4kpku"]
+[ext_resource type="PackedScene" uid="uid://bxpj18jnvubla" path="res://Scenes/transition.tscn" id="4_khg78"]
+
+[node name="PoemScene" type="Node2D"]
+process_mode = 1
+script = ExtResource("1_4kpku")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -116.0
+offset_right = 1917.0
+offset_bottom = 1252.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+texture = ExtResource("1_f17fd")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+offset_left = 100.0
+offset_top = 713.0
+offset_right = 530.0
+offset_bottom = 1098.0
+texture_normal = ExtResource("2_4kpku")
+stretch_mode = 0
+
+[node name="ColorRect" parent="." instance=ExtResource("4_khg78")]
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

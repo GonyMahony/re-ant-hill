@@ -1,0 +1,30 @@
+[gd_scene load_steps=7 format=3 uid="uid://bvpevsfc436qh"]
+
+[ext_resource type="Script" path="res://Scripts/gameover.gd" id="1_2oltb"]
+[ext_resource type="Texture2D" uid="uid://bn6kplhp5qqy3" path="res://assets/world/end.jpg" id="1_fg4p2"]
+[ext_resource type="Texture2D" uid="uid://b1uxnota02xg2" path="res://assets/world/qui_btn.png" id="2_qpupn"]
+[ext_resource type="Texture2D" uid="uid://cu1fon67k82d0" path="res://assets/world/qui_btn_clicked.png" id="4_bb3cs"]
+[ext_resource type="Texture2D" uid="uid://m2wgb2fisehi" path="res://assets/world/qui_btn_hover.png" id="5_a57xw"]
+[ext_resource type="Script" uid="uid://duu6af1iemnlb" path="res://Scripts/button.gd" id="6_qjy16"]
+
+[node name="Gameover" type="Node2D"]
+script = ExtResource("1_2oltb")
+
+[node name="End" type="Sprite2D" parent="."]
+position = Vector2(960, 540)
+texture = ExtResource("1_fg4p2")
+
+[node name="Quit" type="TextureButton" parent="."]
+offset_left = 248.00003
+offset_top = 439.00003
+offset_right = 578.0
+offset_bottom = 613.0
+scale = Vector2(0.7792785, 0.7792785)
+texture_normal = ExtResource("2_qpupn")
+texture_pressed = ExtResource("4_bb3cs")
+texture_hover = ExtResource("5_a57xw")
+texture_focused = ExtResource("5_a57xw")
+stretch_mode = 0
+script = ExtResource("6_qjy16")
+
+[connection signal="button_down" from="Quit" to="." method="_on_quit_button_down"]

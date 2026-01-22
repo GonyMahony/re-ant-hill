@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=4 format=3 uid="uid://crtebwq7d3cgc"]
+
+[ext_resource type="Texture2D" uid="uid://clduxwgtv40t1" path="res://assets/level_art/level_design/assets.png" id="1_rtv87"]
+[ext_resource type="Script" uid="uid://d3fsgbumnpg0" path="res://Resource/item_resource.gd" id="2_l6apd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6apd"]
+atlas = ExtResource("1_rtv87")
+region = Rect2(151.90004, 201.90004, 132.00005, 90.20003)
+
+[resource]
+script = ExtResource("2_l6apd")
+item_name = "Stick"
+item_texture = SubResource("AtlasTexture_l6apd")
+metadata/_custom_type_script = "uid://d3fsgbumnpg0"

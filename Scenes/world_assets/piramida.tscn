@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://cpi8bvrbphwqg"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_257gl"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_257gl"]
+points = PackedVector2Array(-62, -11, 12, 29, 64, -6, 65, -86, 9, -123)
+
+[node name="piramida" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(0, -48)
+texture = ExtResource("1_257gl")
+region_enabled = true
+region_rect = Rect2(1652.8075, 124.90036, 173.43372, 196.85364)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("ConvexPolygonShape2D_257gl")

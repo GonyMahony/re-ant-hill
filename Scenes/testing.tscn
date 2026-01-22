@@ -1,0 +1,86 @@
+[gd_scene load_steps=13 format=3 uid="uid://d0urdp2ca6qh3"]
+
+[ext_resource type="Script" uid="uid://bqu48pevwmi4n" path="res://Scripts/testing.gd" id="1_lq4et"]
+[ext_resource type="PackedScene" uid="uid://0r4hl683cank" path="res://Scenes/questHUD_ant.tscn" id="2_8si1v"]
+[ext_resource type="PackedScene" uid="uid://bjkyp44b6ihsi" path="res://Scenes/player.tscn" id="2_siu27"]
+[ext_resource type="PackedScene" uid="uid://dpgosjlqkwyn0" path="res://Scenes/item_instance.tscn" id="3_4ppfb"]
+[ext_resource type="PackedScene" uid="uid://dhtdy4g2vbqqc" path="res://Scenes/npc/npc_nursery.tscn" id="8_a06pk"]
+[ext_resource type="PackedScene" uid="uid://dfrmlrv288ir0" path="res://Scenes/npc/npc_3.tscn" id="9_a4ydb"]
+[ext_resource type="PackedScene" uid="uid://bnvpr65b4wag1" path="res://Scenes/npc/npc_2.tscn" id="10_x6ncj"]
+[ext_resource type="PackedScene" uid="uid://cj7mkoi7o2sbn" path="res://Scenes/npc/npc_4.tscn" id="11_383b8"]
+[ext_resource type="PackedScene" uid="uid://db3pisyt8t6ne" path="res://Scenes/npc/npc_carpenter.tscn" id="12_17ygw"]
+[ext_resource type="PackedScene" uid="uid://b3stsypduh2pp" path="res://Scenes/npc/npc_1.tscn" id="13_4u8n4"]
+[ext_resource type="PackedScene" uid="uid://b3koo8up5q3wf" path="res://Scenes/npc/queen.tscn" id="14_2343q"]
+[ext_resource type="PackedScene" uid="uid://d4clx5xqy20x0" path="res://Scenes/recruited_ants.tscn" id="14_xi0es"]
+
+[node name="Testing" type="Node2D"]
+script = ExtResource("1_lq4et")
+
+[node name="QuestHud" parent="." instance=ExtResource("2_8si1v")]
+
+[node name="player" parent="." instance=ExtResource("2_siu27")]
+position = Vector2(1472, 820)
+
+[node name="ItemInstance" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1853, 614)
+
+[node name="ItemInstance11" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1058, 488)
+
+[node name="ItemInstance10" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1870, 835)
+
+[node name="ItemInstance2" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1319, 263)
+
+[node name="ItemInstance3" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1672, 493)
+
+[node name="ItemInstance4" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1854, 247)
+
+[node name="ItemInstance5" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1598, 258)
+
+[node name="ItemInstance6" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1564, 37)
+
+[node name="ItemInstance7" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1781, 387)
+
+[node name="ItemInstance8" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1475, 379)
+
+[node name="ItemInstance9" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(1422, 126)
+
+[node name="ItemInstance12" parent="." instance=ExtResource("3_4ppfb")]
+position = Vector2(815, 332)
+
+[node name="npc_nursery" parent="." instance=ExtResource("8_a06pk")]
+position = Vector2(286, 850)
+scale = Vector2(1, 1)
+
+[node name="npc_3" parent="." instance=ExtResource("9_a4ydb")]
+position = Vector2(719, 912)
+scale = Vector2(1, 1)
+
+[node name="npc_2" parent="." instance=ExtResource("10_x6ncj")]
+position = Vector2(166, 111)
+scale = Vector2(1, 1)
+
+[node name="npc_4" parent="." instance=ExtResource("11_383b8")]
+position = Vector2(1025, 145)
+scale = Vector2(1, 1)
+
+[node name="npc_carpenter" parent="." instance=ExtResource("12_17ygw")]
+position = Vector2(594, 128)
+scale = Vector2(1, 1)
+
+[node name="npc_1" parent="." instance=ExtResource("13_4u8n4")]
+position = Vector2(1091, 896)
+
+[node name="queen" parent="." instance=ExtResource("14_2343q")]
+position = Vector2(497, 524)
+
+[node name="RecruitedAnts" parent="." instance=ExtResource("14_xi0es")]

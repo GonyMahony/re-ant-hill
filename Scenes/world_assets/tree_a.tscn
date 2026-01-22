@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dq5ndef1s4l43"]
+
+[ext_resource type="Texture2D" uid="uid://dfhjifs7ncqg1" path="res://assets/world/assets_unfinished.png" id="1_eakue"]
+
+[node name="treeA" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -101)
+texture = ExtResource("1_eakue")
+region_enabled = true
+region_rect = Rect2(291.86685, 972.6, 337.74722, 372.53076)

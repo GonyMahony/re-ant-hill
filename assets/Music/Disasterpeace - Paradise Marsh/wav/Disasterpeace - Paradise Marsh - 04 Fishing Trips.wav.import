@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dwv31i58e7os4"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 04 Fishing Trips.wav-7ce3badea6414bbc87e47ff4917ae13b.sample"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/wav/Disasterpeace - Paradise Marsh - 04 Fishing Trips.wav"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 04 Fishing Trips.wav-7ce3badea6414bbc87e47ff4917ae13b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

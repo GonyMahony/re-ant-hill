@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cu7qp5mhpu7ds"
+path="res://.godot/imported/ouch.mp3-b539d7a5bf105f0735d1fcaf7d0c8a37.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX/player noises/ouch.mp3"
+dest_files=["res://.godot/imported/ouch.mp3-b539d7a5bf105f0735d1fcaf7d0c8a37.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

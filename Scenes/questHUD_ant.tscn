@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://0r4hl683cank"]
+
+[ext_resource type="Script" uid="uid://cd3w1yyye4qg7" path="res://Scripts/hud.gd" id="1_dddnq"]
+
+[node name="QuestHud" type="CanvasLayer"]
+script = ExtResource("1_dddnq")
+
+[node name="ListOfQuests" type="VBoxContainer" parent="."]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -196.0
+offset_right = 380.0
+offset_bottom = 196.0
+grow_vertical = 2
+
+[node name="QuestLabel" type="Label" parent="ListOfQuests"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+
+[node name="GameTimer" type="Timer" parent="."]
+wait_time = 420.0
+one_shot = true
+
+[node name="TimerLabel" type="Label" parent="."]
+offset_left = 1801.0
+offset_top = 182.0
+offset_right = 1841.0
+offset_bottom = 205.0
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1656.0
+offset_top = 212.0
+offset_right = 1879.0
+offset_bottom = 261.0
+text = "Watch out for the time...
+Queen is already suspicious. "
+horizontal_alignment = 2
+
+[connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]

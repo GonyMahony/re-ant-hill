@@ -1,0 +1,356 @@
+[gd_scene load_steps=73 format=3 uid="uid://cyaer0drifymt"]
+
+[ext_resource type="Texture2D" uid="uid://b1rbaqtoy0uhq" path="res://assets/world/isometric-grid-seamless-pattern-outline-isometric-template-background-hexagon-and-triangles-line-seamless-texture-illustration-on-white-background-vector.jpg" id="1_5lien"]
+[ext_resource type="PackedScene" uid="uid://cc6axiyv65jul" path="res://Scenes/character_ani.tscn" id="2_8jykl"]
+[ext_resource type="PackedScene" uid="uid://0ir4n437vyds" path="res://Scenes/enemy_ani.tscn" id="3_4b134"]
+[ext_resource type="PackedScene" uid="uid://b7swptqem62m" path="res://Scenes/boss.tscn" id="4_7bh0t"]
+[ext_resource type="Texture2D" uid="uid://cuvf0la48ysia" path="res://assets/character/things.png" id="5_4b134"]
+[ext_resource type="PackedScene" uid="uid://crsurowwgc1cb" path="res://Scenes/character stuff/weapon.tscn" id="6_7bh0t"]
+[ext_resource type="PackedScene" uid="uid://d0b843otlxjic" path="res://Scenes/world_assets/house.tscn" id="7_gr4gm"]
+[ext_resource type="PackedScene" uid="uid://bmcqwu0xpbj8q" path="res://Scenes/world_assets/base_lighthouse.tscn" id="8_mteje"]
+[ext_resource type="PackedScene" uid="uid://dj6dj81kvv8j3" path="res://Scenes/world_assets/lighthouse.tscn" id="8_utgpe"]
+[ext_resource type="PackedScene" uid="uid://ck0uwaqjde7xw" path="res://Scenes/world_assets/tree_1.tscn" id="10_sshg4"]
+[ext_resource type="PackedScene" uid="uid://dwdwngjo27lwm" path="res://Scenes/world_assets/tree_2.tscn" id="11_ny80d"]
+[ext_resource type="PackedScene" uid="uid://bbvva8ioqn1li" path="res://Scenes/world_assets/bush_1.tscn" id="12_3yasg"]
+[ext_resource type="PackedScene" uid="uid://bltyp1pdopujx" path="res://Scenes/world_assets/bush_2.tscn" id="13_7m1bb"]
+[ext_resource type="PackedScene" uid="uid://cdyyvqjblpt2b" path="res://Scenes/world_assets/bush_3.tscn" id="14_xos3o"]
+[ext_resource type="PackedScene" uid="uid://bqjcnxqmc12b6" path="res://Scenes/world_assets/paint_tube.tscn" id="15_h3mwx"]
+[ext_resource type="PackedScene" uid="uid://bh27n81v26a3k" path="res://Scenes/world_assets/paint_cap.tscn" id="16_x3drc"]
+[ext_resource type="PackedScene" uid="uid://nnduxr54u5jn" path="res://Scenes/world_assets/pencil.tscn" id="17_lbvuw"]
+[ext_resource type="PackedScene" uid="uid://5ehsewjraki" path="res://Scenes/world_assets/fence.tscn" id="18_ysdxt"]
+[ext_resource type="PackedScene" uid="uid://c01a2apylfe2o" path="res://Scenes/world_assets/fence_2.tscn" id="19_qemm6"]
+[ext_resource type="PackedScene" uid="uid://bdkykbdjmicpb" path="res://Scenes/world_assets/fence_3.tscn" id="20_jmqyl"]
+[ext_resource type="PackedScene" uid="uid://clsensps72gx7" path="res://Scenes/world_assets/cube_1.tscn" id="21_nambs"]
+[ext_resource type="PackedScene" uid="uid://dci687tt4cmm2" path="res://Scenes/world_assets/cube_2.tscn" id="22_l8u8r"]
+[ext_resource type="PackedScene" uid="uid://cmhtnbnuybdkp" path="res://Scenes/world_assets/cube_3.tscn" id="23_slhsk"]
+[ext_resource type="PackedScene" uid="uid://gsdtm0giuoho" path="res://Scenes/world_assets/platform.tscn" id="24_qvnjr"]
+[ext_resource type="PackedScene" uid="uid://cpi8bvrbphwqg" path="res://Scenes/world_assets/piramida.tscn" id="25_msooe"]
+[ext_resource type="PackedScene" uid="uid://d4elxpas0i2le" path="res://Scenes/world_assets/piramida_2.tscn" id="26_24pc8"]
+[ext_resource type="PackedScene" uid="uid://btophrgbdmwhi" path="res://Scenes/world_assets/rock_1.tscn" id="27_bbtjn"]
+[ext_resource type="PackedScene" uid="uid://daw0tel561wdq" path="res://Scenes/world_assets/rock_2.tscn" id="28_8rh8f"]
+[ext_resource type="PackedScene" uid="uid://b6ny8a73r1ssd" path="res://Scenes/world_assets/rock_3.tscn" id="29_g8jqu"]
+[ext_resource type="PackedScene" uid="uid://w8vd2rc2uuwl" path="res://Scenes/world_assets/rock_4.tscn" id="30_mkx5w"]
+[ext_resource type="PackedScene" uid="uid://c2uey5kufkxe2" path="res://Scenes/world_assets/rock_5.tscn" id="31_gpkpk"]
+[ext_resource type="PackedScene" uid="uid://ul7nx3bpbgdr" path="res://Scenes/world_assets/rock_6.tscn" id="32_8qu8o"]
+[ext_resource type="PackedScene" uid="uid://b5272uc8ltu1d" path="res://Scenes/world_assets/rock_7.tscn" id="33_8etuu"]
+[ext_resource type="PackedScene" uid="uid://bebrnbk36k8sa" path="res://Scenes/world_assets/paint_1.tscn" id="34_lsohq"]
+[ext_resource type="PackedScene" uid="uid://fp4v8j6xidv8" path="res://Scenes/world_assets/paint_2.tscn" id="35_lc60s"]
+[ext_resource type="PackedScene" uid="uid://c42s26twl8ssc" path="res://Scenes/world_assets/paint_3.tscn" id="36_dawoq"]
+[ext_resource type="PackedScene" uid="uid://dsnkyxhkyc6o1" path="res://Scenes/world_assets/paint_4.tscn" id="37_2djhn"]
+[ext_resource type="PackedScene" uid="uid://qcpgnk18na71" path="res://Scenes/world_assets/paint_5.tscn" id="38_8605k"]
+[ext_resource type="PackedScene" uid="uid://djrkbu4wawodt" path="res://Scenes/world_assets/paint_6.tscn" id="39_7wfog"]
+[ext_resource type="PackedScene" uid="uid://c3106bl6cvyi0" path="res://Scenes/world_assets/paint_7.tscn" id="40_eaj5u"]
+[ext_resource type="PackedScene" uid="uid://bwgv5lm7prie7" path="res://Scenes/world_assets/paint_8.tscn" id="41_tu0in"]
+[ext_resource type="PackedScene" uid="uid://c6yf4rg25vkds" path="res://Scenes/world_assets/paint_9.tscn" id="42_awd3i"]
+[ext_resource type="PackedScene" uid="uid://g2atjr2hght3" path="res://Scenes/world_assets/art_testing.tscn" id="43_qowmg"]
+[ext_resource type="PackedScene" uid="uid://v6nwbxy1co24" path="res://Scenes/world_assets/paint_11.tscn" id="44_x70w2"]
+[ext_resource type="PackedScene" uid="uid://dpehyfg7cm2dd" path="res://Scenes/world_assets/plant_1.tscn" id="45_724bq"]
+[ext_resource type="PackedScene" uid="uid://drd65wrrxlgyp" path="res://Scenes/world_assets/plant_2.tscn" id="46_oll53"]
+[ext_resource type="PackedScene" uid="uid://cnx37lwsl7cdw" path="res://Scenes/world_assets/plant_3.tscn" id="47_mk5fh"]
+[ext_resource type="PackedScene" uid="uid://xnj7gdlniwyr" path="res://Scenes/world_assets/plant_4.tscn" id="48_dlp6t"]
+[ext_resource type="PackedScene" uid="uid://unlcaj34vkis" path="res://Scenes/world_assets/plant_5.tscn" id="49_0kcco"]
+[ext_resource type="PackedScene" uid="uid://gl7k8rbwn7x8" path="res://Scenes/world_assets/plant_6.tscn" id="50_y6rwt"]
+[ext_resource type="PackedScene" uid="uid://bqn70xuc722j7" path="res://Scenes/world_assets/plant_7.tscn" id="51_brkdd"]
+[ext_resource type="PackedScene" uid="uid://c82be7nxjwk3q" path="res://Scenes/world_assets/plant_8.tscn" id="52_yswex"]
+[ext_resource type="PackedScene" uid="uid://bkabg3dg1m2i8" path="res://Scenes/world_assets/plant_9.tscn" id="53_4g5bp"]
+[ext_resource type="PackedScene" uid="uid://qlj8utaqu85b" path="res://Scenes/world_assets/plant_10.tscn" id="54_37215"]
+[ext_resource type="PackedScene" uid="uid://dmgoy6q1s3exx" path="res://Scenes/world_assets/plant_11.tscn" id="55_61eyl"]
+[ext_resource type="PackedScene" uid="uid://bgvw5efq24t54" path="res://Scenes/world_assets/plant_12.tscn" id="56_ypcxx"]
+[ext_resource type="PackedScene" uid="uid://w3hufa3o8q3a" path="res://Scenes/world_assets/plant_13.tscn" id="57_fdwa0"]
+[ext_resource type="PackedScene" uid="uid://ch0rwogk7fa3p" path="res://Scenes/world_assets/plant_14.tscn" id="58_sxyjt"]
+[ext_resource type="PackedScene" uid="uid://c5h03r187mutv" path="res://Scenes/world_assets/plant_15.tscn" id="59_prirf"]
+[ext_resource type="PackedScene" uid="uid://ce2e7xjxshjj1" path="res://Scenes/world_assets/plant_16.tscn" id="60_qq1g6"]
+[ext_resource type="PackedScene" uid="uid://o1ayo3cw0lng" path="res://Scenes/world_assets/scribble_1.tscn" id="61_jkr0p"]
+[ext_resource type="PackedScene" uid="uid://bcqnq8tlfsut5" path="res://Scenes/world_assets/scribble_2.tscn" id="62_01f46"]
+[ext_resource type="PackedScene" uid="uid://bi81hnyictfjw" path="res://Scenes/world_assets/scribble_3.tscn" id="63_4oa2n"]
+[ext_resource type="PackedScene" uid="uid://cg2egjcd03vxc" path="res://Scenes/world_assets/scribble_4.tscn" id="64_p0aa4"]
+[ext_resource type="Texture2D" uid="uid://bxfcxtqvlw6ig" path="res://assets/world/patj.png" id="65_mteje"]
+[ext_resource type="PackedScene" uid="uid://dq5ndef1s4l43" path="res://Scenes/world_assets/tree_a.tscn" id="66_x3drc"]
+[ext_resource type="PackedScene" uid="uid://dc7hk231nkqdo" path="res://Scenes/world_assets/tree_a_2.tscn" id="67_lbvuw"]
+[ext_resource type="PackedScene" uid="uid://bgtv8qhg6cuw2" path="res://Scenes/world_assets/ground_unf.tscn" id="68_ysdxt"]
+[ext_resource type="PackedScene" uid="uid://cprlothmsdsg3" path="res://Scenes/world_assets/ground_unf_2.tscn" id="69_qemm6"]
+[ext_resource type="PackedScene" uid="uid://b1ejugddc2yrl" path="res://Scenes/world_assets/ground_unf_3.tscn" id="70_jmqyl"]
+[ext_resource type="PackedScene" uid="uid://ctqc55ipph623" path="res://Scenes/world_assets/ground_unf_4.tscn" id="71_nambs"]
+[ext_resource type="PackedScene" uid="uid://vey5ftamlc7h" path="res://Scenes/world_assets/ground_unf_5.tscn" id="72_l8u8r"]
+
+[node name="ArtTesting" type="Node2D"]
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector3" type="Sprite2D" parent="."]
+position = Vector2(2468, 1275)
+texture = ExtResource("1_5lien")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector2" type="Sprite2D" parent="."]
+position = Vector2(548, 1275)
+texture = ExtResource("1_5lien")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector" type="Sprite2D" parent="."]
+position = Vector2(548, 350)
+texture = ExtResource("1_5lien")
+
+[node name="EnemyAni" parent="." instance=ExtResource("3_4b134")]
+position = Vector2(1063.5, 320)
+
+[node name="Boss" parent="." instance=ExtResource("4_7bh0t")]
+position = Vector2(424.5, 95)
+
+[node name="projectile" type="Sprite2D" parent="."]
+position = Vector2(29.5, 135)
+texture = ExtResource("5_4b134")
+region_enabled = true
+region_rect = Rect2(783.79016, 152.23572, 59.091553, 50.40164)
+
+[node name="Weapon" parent="." instance=ExtResource("6_7bh0t")]
+position = Vector2(903.5, 252)
+
+[node name="CharacterAni" parent="." instance=ExtResource("2_8jykl")]
+position = Vector2(777.5, 339)
+
+[node name="house" parent="." instance=ExtResource("7_gr4gm")]
+position = Vector2(922, 1016)
+
+[node name="base_lighthouse" parent="." instance=ExtResource("8_mteje")]
+position = Vector2(274, 1438)
+
+[node name="lighthouse" parent="." instance=ExtResource("8_utgpe")]
+position = Vector2(274, 1425)
+
+[node name="reusables" type="Node2D" parent="."]
+position = Vector2(972, 1569)
+
+[node name="tree1" parent="reusables" instance=ExtResource("10_sshg4")]
+
+[node name="tree2" parent="reusables" instance=ExtResource("11_ny80d")]
+position = Vector2(385, 16)
+
+[node name="bush1" parent="reusables" instance=ExtResource("12_3yasg")]
+position = Vector2(-276, -207)
+
+[node name="bush2" parent="reusables" instance=ExtResource("13_7m1bb")]
+position = Vector2(-362, 16)
+
+[node name="bush3" parent="reusables" instance=ExtResource("14_xos3o")]
+position = Vector2(-342, -367)
+
+[node name="paint_tube" parent="reusables" instance=ExtResource("15_h3mwx")]
+position = Vector2(-972, -19)
+
+[node name="paint_cap" parent="reusables" instance=ExtResource("16_x3drc")]
+position = Vector2(-1194, -38)
+
+[node name="pencil" parent="reusables" instance=ExtResource("17_lbvuw")]
+position = Vector2(-1101, -328)
+
+[node name="fence" parent="reusables" instance=ExtResource("18_ysdxt")]
+position = Vector2(-1149, -438)
+
+[node name="fence2" parent="reusables" instance=ExtResource("19_qemm6")]
+position = Vector2(-1060, -490)
+
+[node name="fence3" parent="reusables" instance=ExtResource("20_jmqyl")]
+position = Vector2(-996, -517)
+
+[node name="cube1" parent="reusables" instance=ExtResource("21_nambs")]
+position = Vector2(-1225, -562)
+
+[node name="cube2" parent="reusables" instance=ExtResource("22_l8u8r")]
+position = Vector2(-1060, -663)
+
+[node name="cube3" parent="reusables" instance=ExtResource("23_slhsk")]
+position = Vector2(-841, -793)
+
+[node name="platform" parent="reusables" instance=ExtResource("24_qvnjr")]
+position = Vector2(-546, -756)
+
+[node name="piramida" parent="reusables" instance=ExtResource("25_msooe")]
+position = Vector2(-1060, -1032)
+
+[node name="piramida2" parent="reusables" instance=ExtResource("26_24pc8")]
+position = Vector2(-1149, -982)
+
+[node name="decorations" type="Node2D" parent="."]
+
+[node name="rock1" parent="decorations" instance=ExtResource("27_bbtjn")]
+position = Vector2(1586, 1068)
+
+[node name="rock2" parent="decorations" instance=ExtResource("28_8rh8f")]
+position = Vector2(1529, 1085)
+
+[node name="rock3" parent="decorations" instance=ExtResource("29_g8jqu")]
+position = Vector2(1486, 1027)
+
+[node name="rock4" parent="decorations" instance=ExtResource("30_mkx5w")]
+position = Vector2(1658, 1085)
+
+[node name="rock5" parent="decorations" instance=ExtResource("31_gpkpk")]
+position = Vector2(1586, 1126)
+
+[node name="rock6" parent="decorations" instance=ExtResource("32_8qu8o")]
+position = Vector2(1682, 1135)
+
+[node name="rock7" parent="decorations" instance=ExtResource("33_8etuu")]
+position = Vector2(1734, 1109)
+
+[node name="paint1" parent="decorations" instance=ExtResource("34_lsohq")]
+position = Vector2(1658, 1253)
+
+[node name="paint2" parent="decorations" instance=ExtResource("35_lc60s")]
+position = Vector2(1845, 1241)
+
+[node name="paint3" parent="decorations" instance=ExtResource("36_dawoq")]
+position = Vector2(1695, 1351)
+
+[node name="paint4" parent="decorations" instance=ExtResource("37_2djhn")]
+position = Vector2(1853, 1363)
+
+[node name="paint5" parent="decorations" instance=ExtResource("38_8605k")]
+position = Vector2(1785, 1459)
+
+[node name="paint6" parent="decorations" instance=ExtResource("39_7wfog")]
+position = Vector2(1986, 1325)
+
+[node name="paint7" parent="decorations" instance=ExtResource("40_eaj5u")]
+position = Vector2(1963, 1396)
+
+[node name="paint8" parent="decorations" instance=ExtResource("41_tu0in")]
+position = Vector2(1882, 1438)
+
+[node name="paint9" parent="decorations" instance=ExtResource("42_awd3i")]
+position = Vector2(2060, 1401)
+
+[node name="paint10" parent="decorations" instance=ExtResource("43_qowmg")]
+position = Vector2(1963, 1462)
+
+[node name="paint11" parent="decorations" instance=ExtResource("44_x70w2")]
+position = Vector2(2090, 1476)
+
+[node name="plant1" parent="decorations" instance=ExtResource("45_724bq")]
+position = Vector2(1993, 958)
+
+[node name="plant2" parent="decorations" instance=ExtResource("46_oll53")]
+position = Vector2(1903, 958)
+
+[node name="plant3" parent="decorations" instance=ExtResource("47_mk5fh")]
+position = Vector2(1950, 1007)
+
+[node name="plant4" parent="decorations" instance=ExtResource("48_dlp6t")]
+position = Vector2(2059, 1016)
+
+[node name="plant5" parent="decorations" instance=ExtResource("49_0kcco")]
+position = Vector2(2134, 958)
+
+[node name="plant6" parent="decorations" instance=ExtResource("50_y6rwt")]
+position = Vector2(2166, 1027)
+
+[node name="plant7" parent="decorations" instance=ExtResource("51_brkdd")]
+position = Vector2(2117, 1085)
+
+[node name="plant8" parent="decorations" instance=ExtResource("52_yswex")]
+position = Vector2(2018, 1079)
+
+[node name="plant9" parent="decorations" instance=ExtResource("53_4g5bp")]
+position = Vector2(2092, 1183)
+
+[node name="plant10" parent="decorations" instance=ExtResource("54_37215")]
+position = Vector2(2184, 1085)
+
+[node name="plant11" parent="decorations" instance=ExtResource("55_61eyl")]
+position = Vector2(2254, 1037)
+
+[node name="plant12" parent="decorations" instance=ExtResource("56_ypcxx")]
+position = Vector2(2264, 1112)
+
+[node name="plant13" parent="decorations" instance=ExtResource("57_fdwa0")]
+position = Vector2(2215, 1164)
+
+[node name="plant14" parent="decorations" instance=ExtResource("58_sxyjt")]
+position = Vector2(2070, 1135)
+
+[node name="plant15" parent="decorations" instance=ExtResource("59_prirf")]
+position = Vector2(2134, 1135)
+
+[node name="plant16" parent="decorations" instance=ExtResource("60_qq1g6")]
+position = Vector2(2009, 1133)
+
+[node name="scribble1" parent="decorations" instance=ExtResource("61_jkr0p")]
+position = Vector2(2264, 1309)
+
+[node name="scribble2" parent="decorations" instance=ExtResource("62_01f46")]
+position = Vector2(2381, 1253)
+
+[node name="scribble3" parent="decorations" instance=ExtResource("63_4oa2n")]
+position = Vector2(2264, 1438)
+
+[node name="scribble4" parent="decorations" instance=ExtResource("64_p0aa4")]
+position = Vector2(2407, 1386)
+
+[node name="path1" type="Sprite2D" parent="."]
+position = Vector2(2807, 1095)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(80.65077, 33.51352, 371.18567, 378.20474)
+region_filter_clip_enabled = true
+
+[node name="path2" type="Sprite2D" parent="."]
+position = Vector2(2986, 1079)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(1105.5354, 80.93371, 272.0681, 296.26828)
+
+[node name="path3" type="Sprite2D" parent="."]
+position = Vector2(2668, 1386)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path4" type="Sprite2D" parent="."]
+position = Vector2(3196, 1325)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path5" type="Sprite2D" parent="."]
+position = Vector2(2667, 1550)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path6" type="Sprite2D" parent="."]
+position = Vector2(3230, 1613)
+texture = ExtResource("65_mteje")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="particle_boss" type="Sprite2D" parent="."]
+position = Vector2(-77, 139)
+texture = ExtResource("5_4b134")
+region_enabled = true
+region_rect = Rect2(309.65878, 618.5795, 81.4216, 88.263794)
+
+[node name="house inside" type="Node2D" parent="."]
+
+[node name="unfinished" type="Node2D" parent="."]
+
+[node name="treeA" parent="unfinished" instance=ExtResource("66_x3drc")]
+position = Vector2(3122, 293)
+
+[node name="treeA2" parent="unfinished" instance=ExtResource("67_lbvuw")]
+position = Vector2(2850, 587)
+
+[node name="groundUnf" parent="unfinished" instance=ExtResource("68_ysdxt")]
+position = Vector2(2407, 360)
+
+[node name="groundUnf2" parent="unfinished" instance=ExtResource("69_qemm6")]
+position = Vector2(2028, 183)
+
+[node name="groundUnf3" parent="unfinished" instance=ExtResource("70_jmqyl")]
+position = Vector2(1803, 459)
+
+[node name="groundUnf4" parent="unfinished" instance=ExtResource("71_nambs")]
+position = Vector2(3684, 283)
+
+[node name="groundUnf5" parent="unfinished" instance=ExtResource("72_l8u8r")]
+position = Vector2(3892, 582)

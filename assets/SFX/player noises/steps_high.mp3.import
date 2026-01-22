@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bbrikup142wks"
+path="res://.godot/imported/steps_high.mp3-9d9449b31331efc59b299d2c4856824a.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX/player noises/steps_high.mp3"
+dest_files=["res://.godot/imported/steps_high.mp3-9d9449b31331efc59b299d2c4856824a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

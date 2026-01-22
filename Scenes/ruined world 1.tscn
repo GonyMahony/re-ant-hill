@@ -1,0 +1,331 @@
+[gd_scene load_steps=10 format=3 uid="uid://b1qps37uxngga"]
+
+[ext_resource type="PackedScene" uid="uid://dl10vx8sp4v4p" path="res://Scenes/world.tscn" id="1_k4b0s"]
+[ext_resource type="PackedScene" uid="uid://cprlothmsdsg3" path="res://Scenes/world_assets/ground_unf_2.tscn" id="2_ed4ra"]
+[ext_resource type="PackedScene" uid="uid://b1ejugddc2yrl" path="res://Scenes/world_assets/ground_unf_3.tscn" id="3_7566f"]
+[ext_resource type="PackedScene" uid="uid://dc7hk231nkqdo" path="res://Scenes/world_assets/tree_a_2.tscn" id="4_mdpuc"]
+[ext_resource type="PackedScene" uid="uid://dq5ndef1s4l43" path="res://Scenes/world_assets/tree_a.tscn" id="5_fvlai"]
+[ext_resource type="PackedScene" uid="uid://bgtv8qhg6cuw2" path="res://Scenes/world_assets/ground_unf.tscn" id="6_vjf6b"]
+[ext_resource type="PackedScene" uid="uid://ctqc55ipph623" path="res://Scenes/world_assets/ground_unf_4.tscn" id="7_ih0xl"]
+[ext_resource type="PackedScene" uid="uid://vey5ftamlc7h" path="res://Scenes/world_assets/ground_unf_5.tscn" id="8_njboj"]
+[ext_resource type="Texture2D" uid="uid://ftngscjk1npv" path="res://assets/world/lakeruined.png" id="9_ed4ra"]
+
+[node name="RuinedWorld1" type="Node2D"]
+
+[node name="World" parent="." instance=ExtResource("1_k4b0s")]
+
+[node name="cluster1" type="Node2D" parent="."]
+
+[node name="groundUnf2" parent="cluster1" instance=ExtResource("2_ed4ra")]
+position = Vector2(4683, -469)
+
+[node name="groundUnf3" parent="cluster1" instance=ExtResource("3_7566f")]
+position = Vector2(4681, -629)
+
+[node name="treeA2" parent="cluster1" instance=ExtResource("4_mdpuc")]
+position = Vector2(5550, -1145)
+
+[node name="treeA" parent="cluster1" instance=ExtResource("5_fvlai")]
+position = Vector2(6297, -987)
+
+[node name="groundUnf" parent="cluster1" instance=ExtResource("6_vjf6b")]
+position = Vector2(5705, -781)
+
+[node name="cluster2" type="Node2D" parent="."]
+
+[node name="treeA4" parent="cluster2" instance=ExtResource("5_fvlai")]
+position = Vector2(3904, -1110)
+
+[node name="treeA3" parent="cluster2" instance=ExtResource("5_fvlai")]
+position = Vector2(3269, -1082)
+
+[node name="treeA" parent="cluster2" instance=ExtResource("5_fvlai")]
+position = Vector2(3005, -858)
+
+[node name="treeA2" parent="cluster2" instance=ExtResource("4_mdpuc")]
+position = Vector2(3241, -901)
+
+[node name="treeA5" parent="cluster2" instance=ExtResource("4_mdpuc")]
+position = Vector2(3607, -1039)
+
+[node name="groundUnf4" parent="cluster2" instance=ExtResource("7_ih0xl")]
+position = Vector2(2647, -784)
+
+[node name="groundUnf5" parent="cluster2" instance=ExtResource("8_njboj")]
+position = Vector2(2855, -485)
+
+[node name="groundUnf2" parent="cluster2" instance=ExtResource("2_ed4ra")]
+position = Vector2(3302, -755)
+
+[node name="cluster3" type="Node2D" parent="."]
+
+[node name="treeA3" parent="cluster3" instance=ExtResource("5_fvlai")]
+position = Vector2(1200, -755)
+
+[node name="treeA" parent="cluster3" instance=ExtResource("5_fvlai")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="cluster3" instance=ExtResource("4_mdpuc")]
+position = Vector2(807, -860)
+
+[node name="treeA2" parent="cluster3" instance=ExtResource("4_mdpuc")]
+position = Vector2(1001, -729)
+
+[node name="groundUnf4" parent="cluster3" instance=ExtResource("7_ih0xl")]
+position = Vector2(1186, -293)
+
+[node name="groundUnf5" parent="cluster3" instance=ExtResource("8_njboj")]
+position = Vector2(616, -409)
+
+[node name="cluster4" type="Node2D" parent="."]
+position = Vector2(-1651, -848)
+
+[node name="treeA3" parent="cluster4" instance=ExtResource("5_fvlai")]
+position = Vector2(1200, -755)
+
+[node name="treeA" parent="cluster4" instance=ExtResource("5_fvlai")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="cluster4" instance=ExtResource("4_mdpuc")]
+position = Vector2(663, -993)
+
+[node name="treeA2" parent="cluster4" instance=ExtResource("4_mdpuc")]
+position = Vector2(1725, -215)
+
+[node name="groundUnf4" parent="cluster4" instance=ExtResource("7_ih0xl")]
+position = Vector2(1027, -622)
+
+[node name="groundUnf5" parent="cluster4" instance=ExtResource("8_njboj")]
+position = Vector2(409, -708)
+
+[node name="groundUnf6" parent="cluster4" instance=ExtResource("7_ih0xl")]
+position = Vector2(290, -195)
+
+[node name="cluster5" type="Node2D" parent="."]
+position = Vector2(-1651, -848)
+
+[node name="treeA3" parent="cluster5" instance=ExtResource("5_fvlai")]
+position = Vector2(3278, -1046)
+
+[node name="treeA" parent="cluster5" instance=ExtResource("5_fvlai")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="cluster5" instance=ExtResource("4_mdpuc")]
+position = Vector2(2904, -1238)
+
+[node name="treeA2" parent="cluster5" instance=ExtResource("4_mdpuc")]
+position = Vector2(3002, -1313)
+
+[node name="groundUnf4" parent="cluster5" instance=ExtResource("7_ih0xl")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="cluster5" instance=ExtResource("8_njboj")]
+position = Vector2(2797, -2010)
+
+[node name="groundUnf6" parent="cluster5" instance=ExtResource("7_ih0xl")]
+position = Vector2(2453, -1496)
+
+[node name="groundUnf" parent="cluster5" instance=ExtResource("6_vjf6b")]
+position = Vector2(2946, -1650)
+
+[node name="cluster6" type="Node2D" parent="."]
+position = Vector2(-9644, -2494)
+
+[node name="treeA3" parent="cluster6" instance=ExtResource("5_fvlai")]
+position = Vector2(2609, -2081)
+
+[node name="treeA" parent="cluster6" instance=ExtResource("5_fvlai")]
+position = Vector2(2902, -2307)
+
+[node name="treeA4" parent="cluster6" instance=ExtResource("4_mdpuc")]
+position = Vector2(2565, -1267)
+
+[node name="treeA2" parent="cluster6" instance=ExtResource("4_mdpuc")]
+position = Vector2(1956, -1738)
+
+[node name="groundUnf4" parent="cluster6" instance=ExtResource("7_ih0xl")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="cluster6" instance=ExtResource("8_njboj")]
+position = Vector2(3044, -2035)
+
+[node name="groundUnf6" parent="cluster6" instance=ExtResource("7_ih0xl")]
+position = Vector2(2365, -1796)
+
+[node name="groundUnf" parent="cluster6" instance=ExtResource("6_vjf6b")]
+position = Vector2(2946, -1650)
+
+[node name="treeA5" parent="cluster6" instance=ExtResource("4_mdpuc")]
+position = Vector2(3714, -2041)
+
+[node name="groundUnf2" parent="cluster6" instance=ExtResource("6_vjf6b")]
+position = Vector2(2788, -1742)
+
+[node name="cluster7" type="Node2D" parent="."]
+position = Vector2(1087, -558)
+
+[node name="treeA3" parent="cluster7" instance=ExtResource("5_fvlai")]
+position = Vector2(3729, -1463)
+
+[node name="treeA" parent="cluster7" instance=ExtResource("5_fvlai")]
+position = Vector2(2153, -1255)
+
+[node name="treeA4" parent="cluster7" instance=ExtResource("4_mdpuc")]
+position = Vector2(3030, -1936)
+
+[node name="treeA2" parent="cluster7" instance=ExtResource("4_mdpuc")]
+position = Vector2(3128, -2011)
+
+[node name="groundUnf4" parent="cluster7" instance=ExtResource("7_ih0xl")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="cluster7" instance=ExtResource("8_njboj")]
+position = Vector2(1916, -1905)
+
+[node name="groundUnf6" parent="cluster7" instance=ExtResource("7_ih0xl")]
+position = Vector2(2894, -1688)
+
+[node name="groundUnf" parent="cluster7" instance=ExtResource("6_vjf6b")]
+position = Vector2(3195, -1531)
+
+[node name="groundUnf7" parent="cluster7" instance=ExtResource("8_njboj")]
+position = Vector2(2529, -1447)
+
+[node name="cluster8" type="Node2D" parent="."]
+position = Vector2(-3717, -1372)
+
+[node name="treeA3" parent="cluster8" instance=ExtResource("5_fvlai")]
+position = Vector2(3120, -2134)
+
+[node name="treeA" parent="cluster8" instance=ExtResource("5_fvlai")]
+position = Vector2(3447, -2011)
+
+[node name="treeA4" parent="cluster8" instance=ExtResource("4_mdpuc")]
+position = Vector2(3465, -1052)
+
+[node name="treeA2" parent="cluster8" instance=ExtResource("4_mdpuc")]
+position = Vector2(3592, -1831)
+
+[node name="groundUnf4" parent="cluster8" instance=ExtResource("7_ih0xl")]
+position = Vector2(3305, -1772)
+
+[node name="groundUnf5" parent="cluster8" instance=ExtResource("8_njboj")]
+position = Vector2(2101, -2197)
+
+[node name="groundUnf6" parent="cluster8" instance=ExtResource("7_ih0xl")]
+position = Vector2(2561, -1926)
+
+[node name="groundUnf2" parent="cluster8" instance=ExtResource("6_vjf6b")]
+position = Vector2(3890, -1347)
+
+[node name="groundUnf7" parent="cluster8" instance=ExtResource("8_njboj")]
+position = Vector2(3730, -1560)
+
+[node name="treeA5" parent="cluster8" instance=ExtResource("4_mdpuc")]
+position = Vector2(2431, -2339)
+
+[node name="treeA6" parent="cluster8" instance=ExtResource("4_mdpuc")]
+position = Vector2(2628, -2342)
+
+[node name="treeA7" parent="cluster8" instance=ExtResource("4_mdpuc")]
+position = Vector2(2512, -2442)
+
+[node name="cluster9" type="Node2D" parent="."]
+position = Vector2(-6855, -1362)
+
+[node name="Lakeruined" type="Sprite2D" parent="cluster9"]
+position = Vector2(3779, -2594)
+scale = Vector2(0.557, 0.557)
+texture = ExtResource("9_ed4ra")
+
+[node name="treeA3" parent="cluster9" instance=ExtResource("5_fvlai")]
+position = Vector2(3474, -1934)
+
+[node name="treeA" parent="cluster9" instance=ExtResource("5_fvlai")]
+position = Vector2(3539, -957)
+
+[node name="treeA4" parent="cluster9" instance=ExtResource("4_mdpuc")]
+position = Vector2(2957, -1906)
+
+[node name="treeA2" parent="cluster9" instance=ExtResource("4_mdpuc")]
+position = Vector2(3592, -1831)
+
+[node name="groundUnf4" parent="cluster9" instance=ExtResource("7_ih0xl")]
+position = Vector2(3305, -1772)
+
+[node name="groundUnf5" parent="cluster9" instance=ExtResource("8_njboj")]
+position = Vector2(1906, -2313)
+
+[node name="groundUnf6" parent="cluster9" instance=ExtResource("7_ih0xl")]
+position = Vector2(2024, -2056)
+
+[node name="groundUnf" parent="cluster9" instance=ExtResource("6_vjf6b")]
+position = Vector2(2584, -2081)
+
+[node name="groundUnf2" parent="cluster9" instance=ExtResource("6_vjf6b")]
+position = Vector2(3067, -1496)
+
+[node name="groundUnf7" parent="cluster9" instance=ExtResource("8_njboj")]
+position = Vector2(2652, -1673)
+
+[node name="treeA5" parent="cluster9" instance=ExtResource("4_mdpuc")]
+position = Vector2(2431, -2339)
+
+[node name="treeA6" parent="cluster9" instance=ExtResource("4_mdpuc")]
+position = Vector2(2628, -2342)
+
+[node name="treeA7" parent="cluster9" instance=ExtResource("4_mdpuc")]
+position = Vector2(2512, -2442)
+
+[node name="Sprite2D" type="Sprite2D" parent="cluster9"]
+
+[node name="treeA8" parent="cluster9" instance=ExtResource("5_fvlai")]
+position = Vector2(4741, -2611)
+
+[node name="treeA9" parent="cluster9" instance=ExtResource("5_fvlai")]
+position = Vector2(4563, -2430)
+
+[node name="treeA10" parent="cluster9" instance=ExtResource("5_fvlai")]
+position = Vector2(4813, -2459)
+
+[node name="cluster10" type="Node2D" parent="."]
+position = Vector2(-2761, -2469)
+
+[node name="treeA3" parent="cluster10" instance=ExtResource("5_fvlai")]
+position = Vector2(3892, -1967)
+
+[node name="treeA" parent="cluster10" instance=ExtResource("5_fvlai")]
+position = Vector2(3539, -957)
+
+[node name="treeA4" parent="cluster10" instance=ExtResource("4_mdpuc")]
+position = Vector2(2957, -1906)
+
+[node name="treeA2" parent="cluster10" instance=ExtResource("4_mdpuc")]
+position = Vector2(3686, -2128)
+
+[node name="groundUnf4" parent="cluster10" instance=ExtResource("7_ih0xl")]
+position = Vector2(3532, -1996)
+
+[node name="groundUnf5" parent="cluster10" instance=ExtResource("8_njboj")]
+position = Vector2(2129, -2112)
+
+[node name="groundUnf6" parent="cluster10" instance=ExtResource("7_ih0xl")]
+position = Vector2(2678, -1513)
+
+[node name="groundUnf" parent="cluster10" instance=ExtResource("6_vjf6b")]
+position = Vector2(3277, -2209)
+
+[node name="groundUnf7" parent="cluster10" instance=ExtResource("8_njboj")]
+position = Vector2(3872, -1655)
+
+[node name="treeA5" parent="cluster10" instance=ExtResource("4_mdpuc")]
+position = Vector2(3247, -2410)
+
+[node name="treeA6" parent="cluster10" instance=ExtResource("4_mdpuc")]
+position = Vector2(2704, -1714)
+
+[node name="treeA7" parent="cluster10" instance=ExtResource("4_mdpuc")]
+position = Vector2(3106, -2427)
+
+[node name="treeA8" parent="cluster10" instance=ExtResource("5_fvlai")]
+position = Vector2(2615, -1939)

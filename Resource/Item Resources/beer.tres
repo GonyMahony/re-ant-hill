@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=4 format=3 uid="uid://ckpeg621id0qd"]
+
+[ext_resource type="Texture2D" uid="uid://clduxwgtv40t1" path="res://assets/level_art/level_design/assets.png" id="1_viht0"]
+[ext_resource type="Script" uid="uid://d3fsgbumnpg0" path="res://Resource/item_resource.gd" id="2_qco74"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qco74"]
+atlas = ExtResource("1_viht0")
+region = Rect2(1384.0002, 67.000015, 91, 91.00003)
+
+[resource]
+script = ExtResource("2_qco74")
+item_name = "Beer"
+item_texture = SubResource("AtlasTexture_qco74")
+metadata/_custom_type_script = "uid://d3fsgbumnpg0"

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmcqwu0xpbj8q"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_tkac7"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_tkac7"]
+points = PackedVector2Array(2, 93, -144, 12, -1, -99, 144, 1)
+
+[node name="base_lighthouse" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+texture = ExtResource("1_tkac7")
+region_enabled = true
+region_rect = Rect2(1164.0007, 110.000465, 343.00073, 261.00052)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("ConvexPolygonShape2D_tkac7")

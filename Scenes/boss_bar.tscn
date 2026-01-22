@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=3 uid="uid://digcmkxhq18uu"]
+
+[ext_resource type="Script" uid="uid://cpv27yfyqimqm" path="res://Scripts/boss_bar.gd" id="1_05ov0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_re8hu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x8w44"]
+bg_color = Color(0.17010948, 0.6584471, 0.8029646, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5rhme"]
+bg_color = Color(0.18359044, 0.18359047, 0.18359032, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+shadow_color = Color(0, 0, 0, 0.27450982)
+shadow_offset = Vector2(0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_644v5"]
+bg_color = Color(0.96186167, 0, 0.3064888, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="BossBar" type="ProgressBar"]
+z_index = 1
+offset_right = 240.0
+offset_bottom = 4.0
+theme_override_styles/background = SubResource("StyleBoxEmpty_re8hu")
+theme_override_styles/fill = SubResource("StyleBoxFlat_x8w44")
+value = 60.0
+show_percentage = false
+script = ExtResource("1_05ov0")
+
+[node name="DamageBar" type="ProgressBar" parent="."]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_5rhme")
+theme_override_styles/fill = SubResource("StyleBoxFlat_644v5")
+value = 80.0
+show_percentage = false
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.4
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

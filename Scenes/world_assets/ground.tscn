@@ -1,0 +1,62 @@
+[gd_scene load_steps=10 format=3 uid="uid://dsjk2im7dgrf7"]
+
+[ext_resource type="Texture2D" uid="uid://bf64sxactoqmm" path="res://assets/world/patch.png" id="1_ltc8r"]
+[ext_resource type="Texture2D" uid="uid://c8qcilb8evyms" path="res://assets/world/ground.png" id="2_rk6gm"]
+[ext_resource type="Texture2D" uid="uid://cvpc8tmsebg30" path="res://assets/world/ground2.png" id="3_q6q1e"]
+[ext_resource type="Texture2D" uid="uid://cdb68hlvikgwi" path="res://assets/world/ground3.png" id="4_c672q"]
+[ext_resource type="PackedScene" uid="uid://5ehsewjraki" path="res://Scenes/world_assets/fence.tscn" id="5_f4g73"]
+[ext_resource type="Texture2D" uid="uid://g0pawyg8wuo0" path="res://assets/world/ground4.png" id="6_ak55r"]
+[ext_resource type="Texture2D" uid="uid://l6plpwdwtb7t" path="res://assets/world/ground5.png" id="7_grtdv"]
+[ext_resource type="Texture2D" uid="uid://decbrg432he6x" path="res://assets/world/  ground7.png" id="8_rdbsj"]
+[ext_resource type="Texture2D" uid="uid://uq0t3ryuud86" path="res://assets/world/  ground6.png" id="9_b3wmv"]
+
+[node name="ground" type="Node2D"]
+metadata/_edit_lock_ = true
+
+[node name="ground7" type="Sprite2D" parent="."]
+position = Vector2(-2369, -2932)
+texture = ExtResource("1_ltc8r")
+
+[node name="ground1" type="Sprite2D" parent="."]
+position = Vector2(2717, 1245)
+texture = ExtResource("2_rk6gm")
+
+[node name="ground2" type="Sprite2D" parent="."]
+position = Vector2(5380, -562)
+texture = ExtResource("3_q6q1e")
+
+[node name="ground3" type="Sprite2D" parent="."]
+position = Vector2(2321, -3343)
+texture = ExtResource("4_c672q")
+metadata/_edit_lock_ = true
+
+[node name="fence18" parent="ground3" instance=ExtResource("5_f4g73")]
+position = Vector2(2615, 1307)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence19" parent="ground3" instance=ExtResource("5_f4g73")]
+position = Vector2(2677, 1342)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="ground4" type="Sprite2D" parent="."]
+position = Vector2(-1433, -5506)
+texture = ExtResource("6_ak55r")
+metadata/_edit_lock_ = true
+
+[node name="ground5" type="Sprite2D" parent="."]
+position = Vector2(-5053, -4522)
+texture = ExtResource("7_grtdv")
+metadata/_edit_lock_ = true
+
+[node name="ground8" type="Sprite2D" parent="."]
+position = Vector2(-3355, -2878)
+texture = ExtResource("8_rdbsj")
+metadata/_edit_lock_ = true
+
+[node name="ground6" type="Sprite2D" parent="."]
+position = Vector2(405, -793)
+texture = ExtResource("9_b3wmv")
+region_enabled = true
+region_rect = Rect2(0, 0, 7000, 3396)

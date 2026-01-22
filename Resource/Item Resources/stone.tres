@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=4 format=3 uid="uid://clno3lorwetur"]
+
+[ext_resource type="Texture2D" uid="uid://clduxwgtv40t1" path="res://assets/level_art/level_design/assets.png" id="1_infwp"]
+[ext_resource type="Script" uid="uid://d3fsgbumnpg0" path="res://Resource/item_resource.gd" id="2_7ojj2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ojj2"]
+atlas = ExtResource("1_infwp")
+region = Rect2(1535.6365, 468.4546, 177.27283, 143.63641)
+
+[resource]
+script = ExtResource("2_7ojj2")
+item_name = "Stone"
+item_texture = SubResource("AtlasTexture_7ojj2")
+metadata/_custom_type_script = "uid://d3fsgbumnpg0"

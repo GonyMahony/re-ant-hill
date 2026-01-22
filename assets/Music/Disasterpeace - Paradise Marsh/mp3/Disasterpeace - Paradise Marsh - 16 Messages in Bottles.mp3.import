@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cheoj48lwiof0"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 16 Messages in Bottles.mp3-03fd5736ad0a7d7d4169a7c8771ba2d7.mp3str"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/mp3/Disasterpeace - Paradise Marsh - 16 Messages in Bottles.mp3"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 16 Messages in Bottles.mp3-03fd5736ad0a7d7d4169a7c8771ba2d7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

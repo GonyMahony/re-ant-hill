@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj6dj81kvv8j3"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_p4eye"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p4eye"]
+radius = 71.0
+height = 358.0
+
+[node name="lighthouse" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+position = Vector2(0, -272)
+texture = ExtResource("1_p4eye")
+region_enabled = true
+region_rect = Rect2(170.5423, 818.4181, 209.36676, 611.9951)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(1, -113)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2, -52)
+shape = SubResource("CapsuleShape2D_p4eye")

@@ -1,0 +1,3564 @@
+[gd_scene load_steps=63 format=3 uid="uid://dxmcv6mkbxc2k"]
+
+[ext_resource type="PackedScene" uid="uid://dsjk2im7dgrf7" path="res://Scenes/world_assets/ground.tscn" id="1_by3xs"]
+[ext_resource type="Texture2D" uid="uid://b1rbaqtoy0uhq" path="res://assets/world/isometric-grid-seamless-pattern-outline-isometric-template-background-hexagon-and-triangles-line-seamless-texture-illustration-on-white-background-vector.jpg" id="2_wm0vm"]
+[ext_resource type="Texture2D" uid="uid://bxfcxtqvlw6ig" path="res://assets/world/patj.png" id="3_mxhnd"]
+[ext_resource type="PackedScene" uid="uid://btophrgbdmwhi" path="res://Scenes/world_assets/rock_1.tscn" id="4_v7dgx"]
+[ext_resource type="PackedScene" uid="uid://c2uey5kufkxe2" path="res://Scenes/world_assets/rock_5.tscn" id="5_4ylfb"]
+[ext_resource type="PackedScene" uid="uid://b5272uc8ltu1d" path="res://Scenes/world_assets/rock_7.tscn" id="6_o1gwn"]
+[ext_resource type="PackedScene" uid="uid://unlcaj34vkis" path="res://Scenes/world_assets/plant_5.tscn" id="7_7jdrg"]
+[ext_resource type="PackedScene" uid="uid://fp4v8j6xidv8" path="res://Scenes/world_assets/paint_2.tscn" id="8_t0c3e"]
+[ext_resource type="PackedScene" uid="uid://qcpgnk18na71" path="res://Scenes/world_assets/paint_5.tscn" id="9_kxjnq"]
+[ext_resource type="PackedScene" uid="uid://c42s26twl8ssc" path="res://Scenes/world_assets/paint_3.tscn" id="10_r86ft"]
+[ext_resource type="PackedScene" uid="uid://g2atjr2hght3" path="res://Scenes/world_assets/art_testing.tscn" id="11_xi685"]
+[ext_resource type="PackedScene" uid="uid://bcqnq8tlfsut5" path="res://Scenes/world_assets/scribble_2.tscn" id="12_oswrw"]
+[ext_resource type="PackedScene" uid="uid://bi81hnyictfjw" path="res://Scenes/world_assets/scribble_3.tscn" id="13_qu1jx"]
+[ext_resource type="PackedScene" uid="uid://dpehyfg7cm2dd" path="res://Scenes/world_assets/plant_1.tscn" id="14_xituk"]
+[ext_resource type="PackedScene" uid="uid://gl7k8rbwn7x8" path="res://Scenes/world_assets/plant_6.tscn" id="15_by77w"]
+[ext_resource type="PackedScene" uid="uid://dmgoy6q1s3exx" path="res://Scenes/world_assets/plant_11.tscn" id="16_0oemt"]
+[ext_resource type="PackedScene" uid="uid://w3hufa3o8q3a" path="res://Scenes/world_assets/plant_13.tscn" id="17_o3n4r"]
+[ext_resource type="PackedScene" uid="uid://ck0uwaqjde7xw" path="res://Scenes/world_assets/tree_1.tscn" id="18_1behd"]
+[ext_resource type="PackedScene" uid="uid://dwdwngjo27lwm" path="res://Scenes/world_assets/tree_2.tscn" id="19_ox5hv"]
+[ext_resource type="PackedScene" uid="uid://bbvva8ioqn1li" path="res://Scenes/world_assets/bush_1.tscn" id="20_l0awq"]
+[ext_resource type="PackedScene" uid="uid://cmhtnbnuybdkp" path="res://Scenes/world_assets/cube_3.tscn" id="21_w86x6"]
+[ext_resource type="PackedScene" uid="uid://cdyyvqjblpt2b" path="res://Scenes/world_assets/bush_3.tscn" id="22_03uv3"]
+[ext_resource type="PackedScene" uid="uid://c01a2apylfe2o" path="res://Scenes/world_assets/fence_2.tscn" id="23_tmxum"]
+[ext_resource type="PackedScene" uid="uid://5ehsewjraki" path="res://Scenes/world_assets/fence.tscn" id="24_sh4l5"]
+[ext_resource type="PackedScene" uid="uid://d0b843otlxjic" path="res://Scenes/world_assets/house.tscn" id="25_p3qyn"]
+[ext_resource type="PackedScene" uid="uid://bmcqwu0xpbj8q" path="res://Scenes/world_assets/base_lighthouse.tscn" id="26_ul2cl"]
+[ext_resource type="PackedScene" uid="uid://dj6dj81kvv8j3" path="res://Scenes/world_assets/lighthouse.tscn" id="27_cr6di"]
+[ext_resource type="PackedScene" uid="uid://nnduxr54u5jn" path="res://Scenes/world_assets/pencil.tscn" id="28_cvn1p"]
+[ext_resource type="PackedScene" uid="uid://bqjcnxqmc12b6" path="res://Scenes/world_assets/paint_tube.tscn" id="29_34iv4"]
+[ext_resource type="PackedScene" uid="uid://bh27n81v26a3k" path="res://Scenes/world_assets/paint_cap.tscn" id="30_4wspn"]
+[ext_resource type="PackedScene" uid="uid://gsdtm0giuoho" path="res://Scenes/world_assets/platform.tscn" id="31_itk0a"]
+[ext_resource type="PackedScene" uid="uid://bdkykbdjmicpb" path="res://Scenes/world_assets/fence_3.tscn" id="32_vsapt"]
+[ext_resource type="PackedScene" uid="uid://dci687tt4cmm2" path="res://Scenes/world_assets/cube_2.tscn" id="33_v5470"]
+[ext_resource type="PackedScene" uid="uid://c3106bl6cvyi0" path="res://Scenes/world_assets/paint_7.tscn" id="34_nu4fa"]
+[ext_resource type="PackedScene" uid="uid://clsensps72gx7" path="res://Scenes/world_assets/cube_1.tscn" id="35_20j00"]
+[ext_resource type="PackedScene" uid="uid://bwgv5lm7prie7" path="res://Scenes/world_assets/paint_8.tscn" id="36_blda0"]
+[ext_resource type="PackedScene" uid="uid://dq5ndef1s4l43" path="res://Scenes/world_assets/tree_a.tscn" id="37_jh1ep"]
+[ext_resource type="PackedScene" uid="uid://vey5ftamlc7h" path="res://Scenes/world_assets/ground_unf_5.tscn" id="38_rmyb4"]
+[ext_resource type="PackedScene" uid="uid://bgtv8qhg6cuw2" path="res://Scenes/world_assets/ground_unf.tscn" id="39_k440k"]
+[ext_resource type="PackedScene" uid="uid://cprlothmsdsg3" path="res://Scenes/world_assets/ground_unf_2.tscn" id="40_gupkb"]
+[ext_resource type="PackedScene" uid="uid://b1ejugddc2yrl" path="res://Scenes/world_assets/ground_unf_3.tscn" id="41_emp80"]
+[ext_resource type="PackedScene" uid="uid://ctqc55ipph623" path="res://Scenes/world_assets/ground_unf_4.tscn" id="42_ka8tq"]
+[ext_resource type="PackedScene" uid="uid://dc7hk231nkqdo" path="res://Scenes/world_assets/tree_a_2.tscn" id="43_7gtwk"]
+[ext_resource type="Texture2D" uid="uid://du4mbsyxgsrj2" path="res://assets/world/  ground8.png" id="44_qtrg0"]
+[ext_resource type="PackedScene" uid="uid://bgvw5efq24t54" path="res://Scenes/world_assets/plant_12.tscn" id="45_feh5d"]
+[ext_resource type="PackedScene" uid="uid://ch0rwogk7fa3p" path="res://Scenes/world_assets/plant_14.tscn" id="46_p4h8u"]
+[ext_resource type="PackedScene" uid="uid://c5h03r187mutv" path="res://Scenes/world_assets/plant_15.tscn" id="47_6ydic"]
+[ext_resource type="PackedScene" uid="uid://ce2e7xjxshjj1" path="res://Scenes/world_assets/plant_16.tscn" id="48_sq07a"]
+[ext_resource type="PackedScene" uid="uid://xnj7gdlniwyr" path="res://Scenes/world_assets/plant_4.tscn" id="49_adw3f"]
+[ext_resource type="PackedScene" uid="uid://qlj8utaqu85b" path="res://Scenes/world_assets/plant_10.tscn" id="50_o8nos"]
+[ext_resource type="PackedScene" uid="uid://bqn70xuc722j7" path="res://Scenes/world_assets/plant_7.tscn" id="51_f7dgg"]
+[ext_resource type="PackedScene" uid="uid://cnx37lwsl7cdw" path="res://Scenes/world_assets/plant_3.tscn" id="52_6wng2"]
+[ext_resource type="PackedScene" uid="uid://cpi8bvrbphwqg" path="res://Scenes/world_assets/piramida.tscn" id="53_khn4f"]
+[ext_resource type="PackedScene" uid="uid://d4elxpas0i2le" path="res://Scenes/world_assets/piramida_2.tscn" id="54_hjec7"]
+[ext_resource type="Texture2D" uid="uid://cctg6mod5yvf0" path="res://assets/world/lake.png" id="55_wm4qe"]
+[ext_resource type="PackedScene" uid="uid://djrkbu4wawodt" path="res://Scenes/world_assets/paint_6.tscn" id="56_8ospn"]
+[ext_resource type="PackedScene" uid="uid://bltyp1pdopujx" path="res://Scenes/world_assets/bush_2.tscn" id="57_a366k"]
+[ext_resource type="PackedScene" uid="uid://o1ayo3cw0lng" path="res://Scenes/world_assets/scribble_1.tscn" id="58_xu0u0"]
+[ext_resource type="PackedScene" uid="uid://b6ny8a73r1ssd" path="res://Scenes/world_assets/rock_3.tscn" id="59_ynqml"]
+[ext_resource type="PackedScene" uid="uid://w8vd2rc2uuwl" path="res://Scenes/world_assets/rock_4.tscn" id="60_j634w"]
+[ext_resource type="PackedScene" uid="uid://ul7nx3bpbgdr" path="res://Scenes/world_assets/rock_6.tscn" id="61_0a6ub"]
+[ext_resource type="PackedScene" uid="uid://cg2egjcd03vxc" path="res://Scenes/world_assets/scribble_4.tscn" id="62_yn021"]
+
+[node name="World" type="Node2D"]
+
+[node name="ground" parent="." instance=ExtResource("1_by3xs")]
+
+[node name="grid_pattern" type="Node2D" parent="."]
+visible = false
+position = Vector2(2056, -1328)
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector3" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(960, 462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector4" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(960, 1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector5" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(2880, 462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector6" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(2880, 1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector7" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(960, -1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector8" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(960, -462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector9" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(2880, -1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector10" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(2880, -462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector11" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(4800, 462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector12" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(4800, 1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector13" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(4800, -1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector14" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(4800, -462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector15" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(960, -2312.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector16" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(2880, -2312.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector17" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(4800, -2312.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector18" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(-960, 462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector19" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(-960, 1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector20" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(-960, -1387.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector21" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(-960, -462.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="IsometricGridSeamlessPatternOutlineIsometricTemplateBackgroundHexagonAndTrianglesLineSeamlessTextureIllustrationOnWhiteBackgroundVector22" type="Sprite2D" parent="grid_pattern"]
+position = Vector2(-960, -2312.5)
+texture = ExtResource("2_wm0vm")
+
+[node name="path" type="Node2D" parent="."]
+position = Vector2(2717, 1245)
+
+[node name="path3" type="Sprite2D" parent="path"]
+position = Vector2(773, -572)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path3" type="Sprite2D" parent="path/path3"]
+position = Vector2(-1105, 705)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path4" type="Sprite2D" parent="path"]
+position = Vector2(1397, -487)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path5" type="Sprite2D" parent="path"]
+position = Vector2(1830, -752)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path1" type="Sprite2D" parent="path"]
+position = Vector2(1944, -1255)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(80.65077, 33.51352, 371.18567, 378.20474)
+region_filter_clip_enabled = true
+
+[node name="path6" type="Sprite2D" parent="path"]
+position = Vector2(374, -1518.5)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path7" type="Sprite2D" parent="path"]
+position = Vector2(-1061, -1402)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path7" type="Sprite2D" parent="path/path7"]
+position = Vector2(324, -196)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path8" type="Sprite2D" parent="path"]
+position = Vector2(-1651.5, -1348)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="path14" type="Sprite2D" parent="path"]
+position = Vector2(-2309.5, -1743)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="path15" type="Sprite2D" parent="path"]
+position = Vector2(-2806, -4035)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="path16" type="Sprite2D" parent="path"]
+position = Vector2(-7401, -4148)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="path17" type="Sprite2D" parent="path"]
+position = Vector2(-6838, -3826)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="path2" type="Sprite2D" parent="path"]
+position = Vector2(-2593, -293)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1105.5354, 80.93371, 272.0681, 296.26828)
+
+[node name="path13" type="Sprite2D" parent="path"]
+position = Vector2(1264, -2034.5)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path9" type="Sprite2D" parent="path"]
+position = Vector2(2265, -1540)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path10" type="Sprite2D" parent="path"]
+position = Vector2(2636, -1837)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1105.5354, 80.93371, 272.0681, 296.26828)
+
+[node name="path11" type="Sprite2D" parent="path"]
+position = Vector2(2386, -2042)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path12" type="Sprite2D" parent="path"]
+position = Vector2(852, -1791.5)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="details" type="Node2D" parent="."]
+
+[node name="rock1" parent="details" instance=ExtResource("4_v7dgx")]
+position = Vector2(1619, 1076)
+
+[node name="rock3" parent="details" instance=ExtResource("4_v7dgx")]
+position = Vector2(3914, -2349)
+
+[node name="rock2" parent="details" instance=ExtResource("4_v7dgx")]
+position = Vector2(2315, 47)
+
+[node name="rock6" parent="details" instance=ExtResource("5_4ylfb")]
+position = Vector2(2994, 1879)
+
+[node name="rock5" parent="details" instance=ExtResource("5_4ylfb")]
+position = Vector2(1543, 1002)
+
+[node name="rock7" parent="details" instance=ExtResource("6_o1gwn")]
+position = Vector2(3240, 597)
+
+[node name="plant5" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(3233, 666)
+
+[node name="plant8" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(2960, -118)
+
+[node name="plant7" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(3494, 56)
+
+[node name="plant9" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(3494, -965)
+
+[node name="plant10" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(3674, -1124)
+
+[node name="plant14" parent="details" instance=ExtResource("7_7jdrg")]
+position = Vector2(4422, -1613)
+rotation = 3.1415927
+
+[node name="paint2" parent="details" instance=ExtResource("8_t0c3e")]
+position = Vector2(3546, 1066)
+
+[node name="paint5" parent="details" instance=ExtResource("9_kxjnq")]
+position = Vector2(3597, 742)
+
+[node name="paint6" parent="details" instance=ExtResource("9_kxjnq")]
+position = Vector2(3545, -1154)
+
+[node name="paint3" parent="details" instance=ExtResource("10_r86ft")]
+position = Vector2(2233, 1062)
+
+[node name="paint4" parent="details" instance=ExtResource("10_r86ft")]
+position = Vector2(4464, -1122)
+
+[node name="paint10" parent="details" instance=ExtResource("11_xi685")]
+position = Vector2(4080, 672)
+
+[node name="scribble2" parent="details" instance=ExtResource("12_oswrw")]
+position = Vector2(4742, 252)
+
+[node name="scribble3" parent="details" instance=ExtResource("13_qu1jx")]
+position = Vector2(4793, 129)
+
+[node name="plant1" parent="details" instance=ExtResource("14_xituk")]
+position = Vector2(3121, 767)
+
+[node name="plant2" parent="details" instance=ExtResource("14_xituk")]
+position = Vector2(3791, -38)
+
+[node name="plant6" parent="details" instance=ExtResource("15_by77w")]
+position = Vector2(3449, 854)
+
+[node name="plant11" parent="details" instance=ExtResource("16_0oemt")]
+position = Vector2(3537, 864)
+
+[node name="plant18" parent="details" instance=ExtResource("16_0oemt")]
+position = Vector2(4014, -1288)
+
+[node name="plant19" parent="details" instance=ExtResource("16_0oemt")]
+position = Vector2(3272, -1676)
+
+[node name="plant20" parent="details" instance=ExtResource("16_0oemt")]
+position = Vector2(797, -757)
+
+[node name="plant12" parent="details" instance=ExtResource("16_0oemt")]
+position = Vector2(3560, 12)
+
+[node name="plant13" parent="details" instance=ExtResource("17_o3n4r")]
+position = Vector2(4006, 1060)
+
+[node name="plant15" parent="details" instance=ExtResource("17_o3n4r")]
+position = Vector2(5181, -2056.9998)
+rotation = -1.0471976
+
+[node name="plant16" parent="details" instance=ExtResource("17_o3n4r")]
+position = Vector2(5193, -2062)
+rotation = -0.7853982
+
+[node name="plant17" parent="details" instance=ExtResource("17_o3n4r")]
+position = Vector2(5209, -2059.9998)
+
+[node name="vegeteation" type="Node2D" parent="."]
+
+[node name="tree28" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(3068, 139)
+
+[node name="tree29" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2199, -113)
+
+[node name="tree30" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1605, -704)
+
+[node name="tree31" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1381, -663)
+
+[node name="tree32" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1381, -663)
+
+[node name="tree33" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1281, -844)
+
+[node name="tree34" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1083, -906)
+
+[node name="tree35" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1160, -763)
+
+[node name="tree36" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2154, -1023)
+
+[node name="tree37" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2154, -1023)
+
+[node name="tree38" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3747, 238)
+
+[node name="tree39" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(4457, 331)
+
+[node name="tree40" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3959, 324)
+
+[node name="tree41" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2713, 122)
+
+[node name="tree42" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2887, 237)
+
+[node name="tree43" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3345, -72)
+
+[node name="tree44" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3227, 101)
+
+[node name="tree45" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2129, 147)
+
+[node name="tree46" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2078, -44)
+
+[node name="tree47" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(5830, -232)
+
+[node name="tree1" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3044, 489)
+
+[node name="tree2" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(3374, 332)
+
+[node name="tree20" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(3761, -216)
+
+[node name="tree19" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3947, -203)
+
+[node name="tree18" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2538, 200)
+
+[node name="tree4" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2796, 546)
+scale = Vector2(1.2942523, 0.90136576)
+
+[node name="tree6" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2295, 666)
+
+[node name="tree3" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2596, 693)
+rotation = -3.1415925
+scale = Vector2(1.1192238, -0.9043328)
+
+[node name="bush1" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(4232, 1063)
+
+[node name="tree9" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2064, 793)
+
+[node name="tree5" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2428, 817)
+scale = Vector2(-1, 1)
+
+[node name="tree7" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2196, 884)
+
+[node name="bush11" parent="vegeteation/tree7" instance=ExtResource("20_l0awq")]
+position = Vector2(-1388, 488)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree8" parent="vegeteation/tree7" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1562, 545)
+
+[node name="tree7" parent="vegeteation/tree7" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1410, 338)
+
+[node name="tree9" parent="vegeteation/tree7" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1774, 483)
+scale = Vector2(-1, 1)
+
+[node name="bush8" parent="vegeteation/tree7" instance=ExtResource("20_l0awq")]
+position = Vector2(-1653, 736)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="bush9" parent="vegeteation/tree7" instance=ExtResource("20_l0awq")]
+position = Vector2(-1790, 657)
+rotation = 3.1415927
+scale = Vector2(-1, -1)
+
+[node name="cube3" parent="vegeteation/tree7" instance=ExtResource("21_w86x6")]
+position = Vector2(-1275, 239)
+
+[node name="bush10" parent="vegeteation/tree7" instance=ExtResource("20_l0awq")]
+position = Vector2(-1914, 582)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="bush3" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(4312, 823)
+
+[node name="bush11" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(3851, -121)
+
+[node name="bush12" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(6783, -355)
+
+[node name="bush10" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(5293, -1165)
+
+[node name="tree8" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(3189, 1227)
+
+[node name="bush4" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(3280, 1322)
+
+[node name="bush13" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(1778, -1294)
+
+[node name="bush15" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(1753, -1207)
+
+[node name="bush5" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(3247, 1395)
+
+[node name="bush14" parent="vegeteation" instance=ExtResource("22_03uv3")]
+position = Vector2(3099, 1285)
+scale = Vector2(1.256233, 1.4445117)
+
+[node name="bush7" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(1559, 918)
+
+[node name="tree10" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(1787, 865)
+scale = Vector2(-1, 1)
+
+[node name="tree21" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(1809, 16)
+scale = Vector2(-1, 1)
+
+[node name="bush6" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(1744, 1029)
+
+[node name="tree12" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1331, 940)
+
+[node name="tree22" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1340, 288)
+
+[node name="bush2" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(1978, 994)
+
+[node name="tree11" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(1194, 1090)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree13" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(162, 415)
+
+[node name="tree24" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(162, 415)
+
+[node name="tree23" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(-788, 664)
+
+[node name="tree14" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(463, 442)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree15" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(-178, 574)
+
+[node name="tree17" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(63, 633)
+
+[node name="bush9" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(470, 611)
+
+[node name="tree16" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(305, 680)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="tree51" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(-397, 674)
+rotation = -3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree52" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(-435, 873)
+
+[node name="bush8" parent="vegeteation" instance=ExtResource("20_l0awq")]
+position = Vector2(-235, 822)
+
+[node name="tree27" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2477, 954)
+
+[node name="tree25" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(2631, 1060)
+rotation = 0.0032185707
+scale = Vector2(1.0000381, 0.88269436)
+
+[node name="tree53" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(2978, 1284)
+
+[node name="tree48" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3148, 1497)
+scale = Vector2(1.0102708, 1.1481398)
+
+[node name="tree26" parent="vegeteation" instance=ExtResource("19_ox5hv")]
+position = Vector2(3338, 1592)
+
+[node name="tree49" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3492, 1629)
+
+[node name="tree50" parent="vegeteation" instance=ExtResource("18_1behd")]
+position = Vector2(3067, 1710)
+scale = Vector2(0.9403799, 1)
+
+[node name="structures" type="Node2D" parent="."]
+
+[node name="fence4" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(3975, 524)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence5" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4034, 558)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence6" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(4105, 606)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence22" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(2623, -2173)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence23" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2694, -2125)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence24" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(2565, -2207)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="fence25" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2636, -2159)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="house" parent="structures" instance=ExtResource("25_p3qyn")]
+position = Vector2(3654, 570)
+scale = Vector2(-1, 1)
+
+[node name="fence3" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(3346, 425)
+
+[node name="fence2" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(3289, 458)
+
+[node name="fence16" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(3497, -1147)
+
+[node name="fence" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(3221, 500)
+
+[node name="fence17" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(3424, -1099)
+
+[node name="fence18" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2403, -1631)
+
+[node name="fence19" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2403, -1631)
+
+[node name="fence20" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2341, -1596)
+
+[node name="fence21" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(2278, -1560)
+
+[node name="base_lighthouse" parent="structures" instance=ExtResource("26_ul2cl")]
+y_sort_enabled = false
+position = Vector2(24, 817)
+
+[node name="lighthouse" parent="structures" instance=ExtResource("27_cr6di")]
+y_sort_enabled = false
+position = Vector2(23, 820)
+
+[node name="pencil" parent="structures" instance=ExtResource("28_cvn1p")]
+y_sort_enabled = false
+position = Vector2(4393.9995, 732)
+rotation = 2.1056035
+
+[node name="paint_tube" parent="structures" instance=ExtResource("29_34iv4")]
+position = Vector2(3759, 1353)
+
+[node name="paint_cap" parent="structures/paint_tube" instance=ExtResource("30_4wspn")]
+position = Vector2(-78, -225)
+
+[node name="paint_cap2" parent="structures/paint_tube" instance=ExtResource("30_4wspn")]
+position = Vector2(843, -2437)
+
+[node name="platform" parent="structures" instance=ExtResource("31_itk0a")]
+position = Vector2(2223, 1487)
+
+[node name="pencil2" parent="structures" instance=ExtResource("28_cvn1p")]
+position = Vector2(1260, 1147)
+
+[node name="fence7" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(4485, 1156)
+
+[node name="fence26" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(747, -2032)
+
+[node name="fence27" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(823, -2075)
+
+[node name="fence28" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(890, -2118)
+
+[node name="fence13" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(7200, -552)
+
+[node name="fence14" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(7257, -589)
+
+[node name="fence15" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(7314, -625)
+
+[node name="fence8" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(4407, 1202)
+
+[node name="fence9" parent="structures" instance=ExtResource("32_vsapt")]
+position = Vector2(4326, 1246)
+
+[node name="platform2" parent="structures" instance=ExtResource("31_itk0a")]
+position = Vector2(-175, 1231)
+
+[node name="fence10" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4668, -237)
+
+[node name="fence11" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4611, -204)
+
+[node name="fence12" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(4543, -162)
+
+[node name="fence29" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4629, -1711)
+
+[node name="fence32" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4689, -1744)
+
+[node name="fence33" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4749, -1779)
+
+[node name="fence30" parent="structures" instance=ExtResource("23_tmxum")]
+position = Vector2(4572, -1678)
+
+[node name="fence31" parent="structures" instance=ExtResource("24_sh4l5")]
+position = Vector2(4504, -1636)
+
+[node name="vegetation area 2" type="Node2D" parent="."]
+y_sort_enabled = true
+position = Vector2(31, 55)
+
+[node name="tree2" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5038, 636)
+
+[node name="cube2" parent="vegetation area 2" instance=ExtResource("33_v5470")]
+position = Vector2(2485, -1013)
+
+[node name="tree4" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5873, -50)
+
+[node name="tree5" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6058, -202)
+
+[node name="tree6" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6346, -305)
+
+[node name="tree11" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(7348, -838)
+
+[node name="tree8" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6448, -1103)
+
+[node name="tree15" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5937, -1503)
+
+[node name="tree12" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(7090, -886)
+
+[node name="tree13" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6916, -1169)
+
+[node name="tree14" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6914, -550)
+
+[node name="tree10" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(7200, -1036)
+
+[node name="tree9" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6267, -1032)
+
+[node name="tree20" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5735, -1379)
+
+[node name="tree51" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1985, -1056)
+
+[node name="tree55" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1766, -1066)
+
+[node name="tree57" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1762, -2049)
+
+[node name="tree58" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1827, -1857)
+
+[node name="tree59" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1624, -1937)
+
+[node name="tree66" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(33, -1833)
+
+[node name="tree180" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(33, -1833)
+
+[node name="tree60" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1235, -1607)
+
+[node name="tree21" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5242, -1392)
+
+[node name="paint7" parent="vegetation area 2" instance=ExtResource("34_nu4fa")]
+position = Vector2(-1428, 224)
+
+[node name="tree23" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5642, -1493)
+
+[node name="bush71" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(954, -745)
+
+[node name="tree22" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5047, -1308)
+
+[node name="tree37" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3801, -1518)
+
+[node name="tree38" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2767, -2056)
+
+[node name="tree76" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2591, -1882)
+
+[node name="tree39" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(4490, -2631)
+
+[node name="tree40" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(4851, -2293)
+
+[node name="tree49" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(4956, -2379)
+
+[node name="cube1" parent="vegetation area 2" instance=ExtResource("35_20j00")]
+position = Vector2(2348, -972)
+
+[node name="tree41" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(4789, -2072)
+
+[node name="tree42" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3907, -2637)
+
+[node name="tree45" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3769, -2562)
+
+[node name="tree68" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1786, -2337)
+
+[node name="tree71" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1985, -2408)
+
+[node name="tree173" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2173, -2762)
+
+[node name="tree69" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2161, -2413)
+
+[node name="tree70" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2161, -2413)
+
+[node name="tree46" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(4186, -2746)
+
+[node name="paint8" parent="vegetation area 2" instance=ExtResource("36_blda0")]
+position = Vector2(1254, -1448)
+
+[node name="tree27" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(5700, 132)
+
+[node name="tree16" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6433, -1424)
+
+[node name="tree17" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6572, -1306)
+
+[node name="tree18" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(6720, -1104)
+
+[node name="tree28" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3227, -1077)
+
+[node name="tree35" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3227, -1077)
+
+[node name="tree29" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3868, -1146)
+
+[node name="tree30" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3666, -1264)
+
+[node name="tree36" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3207, -1831)
+
+[node name="tree44" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3071, -1861)
+
+[node name="tree74" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3071, -1861)
+
+[node name="tree75" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3071, -1861)
+
+[node name="tree47" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(4009, -2707)
+
+[node name="tree48" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3996, -2568)
+
+[node name="tree43" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2729, -1777)
+
+[node name="tree72" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2729, -1777)
+
+[node name="tree73" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2942, -1982)
+
+[node name="tree157" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2033, -2647)
+
+[node name="tree158" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1897, -2677)
+
+[node name="tree159" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1768, -2798)
+
+[node name="tree160" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2357, -3264)
+
+[node name="tree161" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(684, -3713)
+
+[node name="tree170" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-212, -3515)
+
+[node name="tree164" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1353, -2925)
+
+[node name="tree163" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(290, -3176)
+
+[node name="tree162" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(525, -3131)
+
+[node name="tree31" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3895, -1787)
+
+[node name="tree32" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(4200, -1588)
+
+[node name="tree33" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(4035, -1485)
+rotation = 0.030562153
+
+[node name="tree34" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(4653, -2266.9998)
+rotation = 0.030562153
+
+[node name="tree25" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(4674, -1263)
+
+[node name="tree26" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(6575, -354)
+
+[node name="tree19" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(6977, -843)
+
+[node name="tree24" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(6214, -1354)
+
+[node name="tree77" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3563, -3169)
+
+[node name="tree78" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2663, -3434)
+
+[node name="tree79" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2152, -3834)
+
+[node name="tree80" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3305, -3217)
+
+[node name="tree81" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3131, -3500)
+
+[node name="tree82" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3129, -2881)
+
+[node name="treeA30" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-1005, -5794)
+
+[node name="treeA35" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2809, -4897)
+
+[node name="treeA37" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2672, -5037)
+
+[node name="treeA41" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2682, -5267)
+
+[node name="treeA42" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2682, -5267)
+
+[node name="treeA38" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2971, -5189)
+
+[node name="treeA43" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-3292, -4851)
+
+[node name="treeA39" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2825, -5059)
+
+[node name="treeA40" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-2915, -4692)
+
+[node name="treeA36" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-1612, -5344)
+
+[node name="treeA31" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-1266, -5774)
+
+[node name="treeA32" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-1358, -6014)
+
+[node name="treeA33" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-1152, -5856)
+
+[node name="treeA34" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-316, -5375)
+
+[node name="tree83" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(3415, -3367)
+
+[node name="tree84" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2482, -3363)
+
+[node name="tree85" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2648, -3755)
+
+[node name="tree86" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(2787, -3637)
+
+[node name="tree90" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1866, -3844)
+
+[node name="tree94" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-76, -3449)
+
+[node name="tree174" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(211, -3774)
+
+[node name="tree175" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(211, -3774)
+
+[node name="tree177" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1, -3530)
+
+[node name="tree95" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1415, -4057)
+
+[node name="tree96" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1554, -3939)
+
+[node name="tree97" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(633, -4146)
+
+[node name="tree108" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1335, -3925)
+
+[node name="tree109" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-839, -3846)
+
+[node name="tree110" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-700, -3728)
+
+[node name="tree111" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1621, -3935)
+
+[node name="tree138" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1031, -3857)
+
+[node name="tree139" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1174, -3956)
+
+[node name="tree91" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1685, -3773)
+
+[node name="tree92" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1851, -4165)
+
+[node name="tree93" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1990, -4047)
+
+[node name="tree103" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1090, -4467)
+
+[node name="tree104" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1099, -4616)
+
+[node name="tree105" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(460, -3027)
+
+[node name="tree178" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(697, -3103)
+
+[node name="tree106" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(928, -4680)
+
+[node name="tree117" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-71, -4671)
+
+[node name="tree118" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-252, -4600)
+
+[node name="tree119" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(53, -4874)
+
+[node name="tree87" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2935, -3435)
+
+[node name="tree88" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(3192, -3174)
+
+[node name="tree89" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(2429, -3685)
+
+[node name="tree98" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(162, -5068)
+
+[node name="tree99" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-21, -5122)
+
+[node name="tree100" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-139, -5399)
+
+[node name="tree115" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1366, -4767)
+
+[node name="tree116" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1381, -5088)
+
+[node name="tree101" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(0, -5281)
+
+[node name="tree123" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1095, -4669)
+
+[node name="tree124" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1272, -4873)
+
+[node name="tree125" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1287, -5194)
+
+[node name="tree126" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1148, -5076)
+
+[node name="tree102" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(395, -4997)
+
+[node name="tree129" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1067, -5635)
+
+[node name="tree130" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-790, -5486)
+
+[node name="tree112" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-967, -4004)
+
+[node name="tree148" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1627, -4164)
+
+[node name="tree113" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1004, -4149)
+
+[node name="tree140" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-791, -4152)
+
+[node name="tree149" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2699, -4774)
+
+[node name="tree147" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1782, -4110)
+
+[node name="tree131" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(374, -3830)
+
+[node name="tree132" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(870, -3751)
+
+[node name="tree133" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1009, -3633)
+
+[node name="tree134" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(742, -3909)
+
+[node name="tree135" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(75, -3347)
+
+[node name="tree127" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-662, -5591)
+
+[node name="tree128" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-620, -5288)
+
+[node name="tree144" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-620, -5288)
+
+[node name="tree145" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1772, -5112)
+
+[node name="tree146" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1589, -5198)
+
+[node name="tree137" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-975, -5458)
+
+[node name="tree143" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1085, -5236)
+
+[node name="tree150" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-1958, -5181)
+
+[node name="tree151" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1521, -3129)
+
+[node name="tree152" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1564, -2931)
+
+[node name="tree153" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1036, -3047)
+
+[node name="tree154" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1219, -3133)
+
+[node name="tree155" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1723, -3171)
+
+[node name="tree172" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1447, -2847)
+
+[node name="tree156" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(850, -3116)
+
+[node name="tree114" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-1201, -4773)
+
+[node name="tree142" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-1456, -4090)
+
+[node name="tree107" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(1286, -4475)
+
+[node name="tree136" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(540, -3932)
+
+[node name="tree141" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-1172, -3722)
+
+[node name="tree171" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(-687, -3892)
+
+[node name="tree120" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-174, -4444)
+
+[node name="tree121" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-80, -4244)
+
+[node name="tree165" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-632, -3542)
+
+[node name="tree166" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-287, -3402)
+
+[node name="tree167" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2512, -4875)
+
+[node name="tree168" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-415, -3560)
+
+[node name="tree169" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-243, -3694)
+
+[node name="tree176" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(133, -3563)
+
+[node name="tree122" parent="vegetation area 2" instance=ExtResource("18_1behd")]
+position = Vector2(22, -4452)
+
+[node name="bush19" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2911, -1667)
+
+[node name="bush20" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2241, -1004)
+
+[node name="bush31" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2430, -1660)
+
+[node name="bush21" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2993, -1635)
+
+[node name="bush32" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1836, -1707)
+
+[node name="bush33" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1752, -1631)
+
+[node name="bush36" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1821, -1664)
+
+[node name="bush37" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1734, -1687)
+
+[node name="bush62" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1118, -1423)
+
+[node name="bush48" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1990, -1647)
+
+[node name="bush76" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1919, -1644)
+
+[node name="bush58" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2071, -2314)
+
+[node name="bush59" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2948, -2891)
+
+[node name="bush66" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2986, -2832)
+
+[node name="bush67" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2904, -2826)
+
+[node name="bush68" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2453, -2259)
+
+[node name="bush49" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1572, -1386)
+
+[node name="bush50" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1664, -1380)
+
+[node name="bush60" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1626, -1426)
+
+[node name="bush34" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(2153, -1576)
+
+[node name="bush47" parent="vegetation area 2" instance=ExtResource("22_03uv3")]
+position = Vector2(1260, -1491)
+
+[node name="tree7" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(6413, -190)
+
+[node name="bush10" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(4396, -96)
+
+[node name="bush15" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3191, -930)
+
+[node name="bush22" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2540, -1664)
+
+[node name="bush23" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3559, -2517)
+
+[node name="bush24" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3386, -2478)
+
+[node name="bush25" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3626, -2431)
+
+[node name="bush73" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3626, -2431)
+
+[node name="bush16" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2643, -1051)
+
+[node name="bush17" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2639, -963)
+
+[node name="bush27" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1966, -943)
+
+[node name="bush35" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1102, -1468)
+
+[node name="bush38" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1872, -1722)
+
+[node name="bush56" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1901, -2173)
+
+[node name="bush55" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1313, -2190)
+
+[node name="bush65" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(3316, -2584)
+
+[node name="bush54" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1457, -2034)
+
+[node name="bush51" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2320, -2274)
+
+[node name="bush52" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2197, -1981)
+
+[node name="bush72" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2342, -1928)
+
+[node name="bush53" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2274, -2347)
+
+[node name="bush42" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1817, -1541)
+
+[node name="bush43" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1714, -1473)
+
+[node name="bush44" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1899, -1477)
+
+[node name="bush45" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1807, -1509)
+
+[node name="bush46" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1366, -1495)
+
+[node name="bush61" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1366, -1495)
+
+[node name="bush57" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1612, -1280)
+
+[node name="bush41" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1138, -484)
+
+[node name="bush69" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(782, -875)
+
+[node name="bush70" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(906, -851)
+
+[node name="bush64" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(187, -891)
+
+[node name="bush74" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(187, -891)
+
+[node name="bush75" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(24, -909)
+
+[node name="bush77" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(115, -947)
+
+[node name="bush30" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1505, -666)
+
+[node name="bush28" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2114, -901)
+
+[node name="bush40" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2100, -1599)
+
+[node name="bush39" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(2382, -1045)
+
+[node name="bush29" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1546, -613)
+
+[node name="tree50" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1711, -720)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree54" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(165, -1323)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree53" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(47, -1458)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree56" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(47, -1458)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree62" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(47, -1458)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree179" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-80, -1039)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree65" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(838, -1036)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree63" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-293, -1524)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree64" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-171, -1769)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree67" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-466, -1648)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree61" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(-629, -1130)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree52" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(1827, -984)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="bush18" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(4342, -2540)
+
+[node name="bush78" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(4831, -1898)
+
+[node name="bush26" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(4595, -2437)
+
+[node name="bush11" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(5506, -1167)
+
+[node name="bush14" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1646, 48)
+
+[node name="bush63" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(1326, 337)
+
+[node name="bush13" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(6120, -1432)
+
+[node name="bush12" parent="vegetation area 2" instance=ExtResource("20_l0awq")]
+position = Vector2(4462, -1189)
+
+[node name="tree3" parent="vegetation area 2" instance=ExtResource("19_ox5hv")]
+position = Vector2(5188, 529)
+scale = Vector2(-1, 1)
+
+[node name="rock8" parent="vegetation area 2" instance=ExtResource("6_o1gwn")]
+position = Vector2(4161, 586)
+
+[node name="paint3" parent="vegetation area 2" instance=ExtResource("10_r86ft")]
+position = Vector2(-1160, -1232)
+
+[node name="groundUnf5" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-4277, -5845)
+
+[node name="groundUnf40" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-3241, -5421)
+
+[node name="groundUnf25" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-4676, -5979)
+
+[node name="groundUnf24" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-2764, -5328)
+
+[node name="groundUnf26" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-1808, -5886)
+
+[node name="groundUnf22" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3083, -5763)
+
+[node name="groundUnf35" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3479, -5532)
+
+[node name="groundUnf21" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2844, -5625)
+
+[node name="groundUnf31" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2605, -5486)
+
+[node name="groundUnf30" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2208, -5718)
+
+[node name="groundUnf20" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3321, -5902)
+
+[node name="groundUnf34" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3717, -5670)
+
+[node name="groundUnf36" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3954, -5813)
+
+[node name="groundUnf" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3239, -6782)
+
+[node name="treeA21" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-5472, -5649)
+
+[node name="treeA23" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-5296, -5689)
+
+[node name="treeA24" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-5276, -5841)
+
+[node name="treeA22" parent="vegetation area 2" instance=ExtResource("37_jh1ep")]
+position = Vector2(-6491, -5096)
+
+[node name="paint_tube" parent="vegetation area 2" instance=ExtResource("29_34iv4")]
+position = Vector2(-5743, -4319)
+
+[node name="groundUnf7" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2762, -6505)
+
+[node name="groundUnf6" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3001, -6643)
+
+[node name="groundUnf8" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3638, -6551)
+
+[node name="groundUnf9" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3161, -6274)
+
+[node name="groundUnf10" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3400, -6412)
+
+[node name="groundUnf11" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2523, -6365)
+
+[node name="groundUnf12" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2046, -6088)
+
+[node name="groundUnf13" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2285, -6226)
+
+[node name="groundUnf14" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2922, -6134)
+
+[node name="groundUnf37" parent="vegetation area 2" instance=ExtResource("38_rmyb4")]
+position = Vector2(-3165, -6763)
+
+[node name="groundUnf15" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2445, -5857)
+
+[node name="groundUnf16" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-2684, -5995)
+
+[node name="groundUnf17" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-4037, -6319)
+
+[node name="groundUnf27" parent="vegetation area 2" instance=ExtResource("40_gupkb")]
+position = Vector2(-3918, -6549)
+
+[node name="groundUnf28" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-4435, -6088)
+
+[node name="groundUnf29" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-4197, -5950)
+
+[node name="groundUnf18" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3560, -6042)
+
+[node name="groundUnf23" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-1809, -5949)
+
+[node name="groundUnf19" parent="vegetation area 2" instance=ExtResource("39_k440k")]
+position = Vector2(-3799, -6180)
+
+[node name="groundUnf2" parent="vegetation area 2" instance=ExtResource("40_gupkb")]
+position = Vector2(-4559, -5813)
+
+[node name="groundUnf3" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-4721, -5880)
+
+[node name="groundUnf32" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-3523, -5369)
+
+[node name="groundUnf38" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-5068, -5473)
+
+[node name="groundUnf41" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-3206, -5460)
+
+[node name="groundUnf42" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-5702, -5372)
+
+[node name="groundUnf39" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-5219, -5475)
+
+[node name="groundUnf33" parent="vegetation area 2" instance=ExtResource("41_emp80")]
+position = Vector2(-2887, -5460)
+
+[node name="groundUnf4" parent="vegetation area 2" instance=ExtResource("42_ka8tq")]
+position = Vector2(-2485, -5444)
+
+[node name="groundUnf38" parent="." instance=ExtResource("40_gupkb")]
+position = Vector2(-2854, -6725)
+
+[node name="groundUnf34" parent="." instance=ExtResource("41_emp80")]
+position = Vector2(-3416, -6749)
+
+[node name="groundUnf36" parent="." instance=ExtResource("41_emp80")]
+position = Vector2(-3099, -6841)
+
+[node name="groundUnf37" parent="." instance=ExtResource("41_emp80")]
+position = Vector2(-3257, -6656)
+
+[node name="groundUnf35" parent="." instance=ExtResource("42_ka8tq")]
+position = Vector2(-1736, -6083)
+
+[node name="groundUnf39" parent="." instance=ExtResource("42_ka8tq")]
+position = Vector2(-3176, -6546)
+
+[node name="groundUnf40" parent="." instance=ExtResource("41_emp80")]
+position = Vector2(-1821, -5731)
+
+[node name="treeA2" parent="." instance=ExtResource("43_7gtwk")]
+position = Vector2(-4548, -6046)
+
+[node name="ground9" type="Sprite2D" parent="."]
+position = Vector2(-2581, -1014)
+texture = ExtResource("44_qtrg0")
+
+[node name="path16" type="Sprite2D" parent="ground9"]
+position = Vector2(661, -73)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(80.65077, 33.51352, 371.18567, 378.20474)
+region_filter_clip_enabled = true
+
+[node name="path17" type="Sprite2D" parent="ground9"]
+position = Vector2(-3031, -2541)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(80.65077, 33.51352, 371.18567, 378.20474)
+region_filter_clip_enabled = true
+
+[node name="path18" type="Sprite2D" parent="ground9"]
+position = Vector2(-1765, -4032)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(80.65077, 33.51352, 371.18567, 378.20474)
+region_filter_clip_enabled = true
+
+[node name="plant12" parent="." instance=ExtResource("45_feh5d")]
+position = Vector2(2293, -1581)
+
+[node name="path16" type="Sprite2D" parent="plant12"]
+position = Vector2(-3915, 753)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path18" type="Sprite2D" parent="plant12"]
+position = Vector2(-3736, -1760)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path17" type="Sprite2D" parent="plant12"]
+position = Vector2(-7520, -1623)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path19" type="Sprite2D" parent="plant12"]
+position = Vector2(-7310, -3128)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="path20" type="Sprite2D" parent="plant12"]
+position = Vector2(-7676, -3344)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1661.5697, 158.1741, 328.13098, 198.91852)
+region_filter_clip_enabled = true
+
+[node name="plant13" parent="." instance=ExtResource("17_o3n4r")]
+position = Vector2(3653, -2393)
+
+[node name="plant14" parent="." instance=ExtResource("46_p4h8u")]
+position = Vector2(3666, -1127)
+
+[node name="plant15" parent="." instance=ExtResource("47_6ydic")]
+position = Vector2(3474, 38)
+
+[node name="plant16" parent="." instance=ExtResource("48_sq07a")]
+position = Vector2(2050, -831)
+
+[node name="plant19" parent="." instance=ExtResource("48_sq07a")]
+position = Vector2(2019, -851)
+
+[node name="plant20" parent="." instance=ExtResource("48_sq07a")]
+position = Vector2(2118, -1505)
+
+[node name="plant4" parent="." instance=ExtResource("49_adw3f")]
+position = Vector2(2371, -2166)
+
+[node name="plant8" parent="." instance=ExtResource("49_adw3f")]
+position = Vector2(1934, -2269)
+
+[node name="plant9" parent="." instance=ExtResource("49_adw3f")]
+position = Vector2(1981, -2260)
+
+[node name="plant11" parent="." instance=ExtResource("49_adw3f")]
+position = Vector2(2356, -2166.0002)
+rotation = -0.6098164
+
+[node name="plant24" parent="." instance=ExtResource("49_adw3f")]
+position = Vector2(947, -1664)
+rotation = -0.6098164
+
+[node name="plant17" parent="." instance=ExtResource("45_feh5d")]
+position = Vector2(3485, -983)
+
+[node name="plant10" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(1255, -476)
+
+[node name="path15" type="Sprite2D" parent="."]
+position = Vector2(-1087, -535)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1004.16583, 579.25244, 561.2172, 344.75537)
+region_filter_clip_enabled = true
+
+[node name="plant18" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(1266, -460)
+rotation = 0.2617994
+
+[node name="plant21" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(211.00002, -1097)
+rotation = 0.2617994
+
+[node name="treeA9" parent="." instance=ExtResource("43_7gtwk")]
+position = Vector2(-4669, -6038)
+
+[node name="treeA24" parent="." instance=ExtResource("43_7gtwk")]
+position = Vector2(-3476, -6727)
+
+[node name="treeA24" parent="treeA24" instance=ExtResource("43_7gtwk")]
+position = Vector2(-4545, -5885)
+
+[node name="treeA15" parent="." instance=ExtResource("43_7gtwk")]
+position = Vector2(-4385, -6147)
+
+[node name="plant23" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(211.00002, -1097)
+rotation = 0.2617994
+
+[node name="plant22" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(-160.00008, -987)
+rotation = 0.2617994
+
+[node name="plant7" parent="." instance=ExtResource("51_f7dgg")]
+position = Vector2(2218, -1492)
+
+[node name="plant6" parent="." instance=ExtResource("15_by77w")]
+position = Vector2(2102, -1466)
+
+[node name="plant5" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(1894, 145)
+
+[node name="cube61" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7252, -4569)
+
+[node name="plant3" parent="." instance=ExtResource("52_6wng2")]
+position = Vector2(1245, -453)
+
+[node name="path16" type="Sprite2D" parent="."]
+position = Vector2(-730, -1849)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path20" type="Sprite2D" parent="."]
+position = Vector2(-142, -2188)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path19" type="Sprite2D" parent="."]
+position = Vector2(-2225, -3243)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path24" type="Sprite2D" parent="."]
+position = Vector2(-5272, -3869)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="cube106" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6421, -3666)
+
+[node name="cube105" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6580, -3575)
+
+[node name="cube47" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7374, -4498)
+
+[node name="cube52" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7376, -4681)
+
+[node name="path25" type="Sprite2D" parent="."]
+position = Vector2(-5272, -3869)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path26" type="Sprite2D" parent="."]
+position = Vector2(-4690, -4388)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(99.17569, 581.396, 570.2239, 341.27625)
+region_filter_clip_enabled = true
+
+[node name="path17" type="Sprite2D" parent="."]
+position = Vector2(-2663, -2977)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="path21" type="Sprite2D" parent="."]
+position = Vector2(-4071, -5290)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(524.6814, 126.760376, 338.80188, 203.28113)
+region_filter_clip_enabled = true
+
+[node name="cube16" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7500, -3781)
+
+[node name="cube25" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7499, -3689)
+
+[node name="tree56" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-2198, -181)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree67" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-2728, -552)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree73" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-2543, -886)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree74" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-2322, -883)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree68" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-2582, -402)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="cube17" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7383, -3669)
+
+[node name="cube18" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7104, -3742)
+
+[node name="cube19" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7267, -3742)
+
+[node name="cube39" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7267, -3742)
+
+[node name="cube94" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5561, -4232)
+
+[node name="cube2" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7348, -3596)
+
+[node name="cube9" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7269, -3550)
+
+[node name="cube10" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7188, -3503)
+
+[node name="cube8" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7348, -3689)
+
+[node name="cube59" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7008, -4608)
+
+[node name="plant1" parent="." instance=ExtResource("14_xituk")]
+position = Vector2(2366, -2146)
+
+[node name="path18" type="Sprite2D" parent="."]
+position = Vector2(303, -2519)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1105.5354, 80.93371, 272.0681, 296.26828)
+
+[node name="path28" type="Sprite2D" parent="."]
+position = Vector2(-4103, -4781)
+texture = ExtResource("3_mxhnd")
+region_enabled = true
+region_rect = Rect2(1105.5354, 80.93371, 272.0681, 296.26828)
+
+[node name="cube50" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7500, -4420)
+
+[node name="cube49" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7500, -4518)
+
+[node name="cube48" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7580, -4380)
+
+[node name="cube36" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7579, -4288)
+
+[node name="cube40" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7089, -4568)
+
+[node name="cube65" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7089, -4568)
+
+[node name="cube66" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7089, -4568)
+
+[node name="cube51" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7336, -4428)
+
+[node name="cube41" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6704, -3507)
+
+[node name="cube46" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6783, -3464)
+
+[node name="cube22" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6785, -3370)
+
+[node name="cube42" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5485, -4100)
+
+[node name="cube108" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5973, -4012)
+
+[node name="cube109" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5811, -4011)
+
+[node name="cube69" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6045, -4514)
+
+[node name="cube26" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7819, -4235)
+
+[node name="cube34" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7662, -4236)
+
+[node name="cube27" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7744, -4190)
+
+[node name="cube28" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7580, -4559)
+
+[node name="cube44" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6052, -3961)
+
+[node name="cube35" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7782, -4358)
+
+[node name="cube32" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7858, -4130)
+
+[node name="cube43" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6127, -4747)
+
+[node name="cube29" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6519, -4793)
+
+[node name="cube57" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6543, -4955)
+
+[node name="cube54" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6847, -4792)
+
+[node name="cube70" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6803, -4912)
+
+[node name="cube71" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6165, -4632)
+
+[node name="cube76" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5605, -4032)
+
+[node name="cube104" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6172, -3898)
+
+[node name="cube101" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6221, -3866)
+
+[node name="cube103" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6303, -3912)
+
+[node name="cube102" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6221, -3864)
+
+[node name="cube104" parent="cube102" instance=ExtResource("33_v5470")]
+position = Vector2(-80, -52)
+
+[node name="cube82" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5841, -4536)
+
+[node name="cube100" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6300, -3821)
+
+[node name="cube77" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6221, -3957)
+
+[node name="cube79" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5566, -4142)
+
+[node name="cube78" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6303, -4097)
+
+[node name="cube90" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6300, -3730)
+
+[node name="cube95" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5649, -4096)
+
+[node name="cube96" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6137, -3637)
+
+[node name="cube86" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6299, -3644)
+
+[node name="cube87" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5443, -4488)
+
+[node name="cube210" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5581, -5412)
+
+[node name="cube138" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5091, -2643)
+
+[node name="cube139" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4604, -2554)
+
+[node name="cube182" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-3821, -1588)
+
+[node name="cube192" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4228, -1942)
+
+[node name="cube193" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4230, -2125)
+
+[node name="cube190" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-3416, -1632)
+
+[node name="cube140" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5976, -2964)
+
+[node name="cube141" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4999, -2697)
+
+[node name="cube142" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5247, -2558)
+
+[node name="cube143" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5166, -2511)
+
+[node name="cube144" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5088, -2464)
+
+[node name="cube148" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4844, -2509)
+
+[node name="cube145" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5331, -2418)
+
+[node name="cube146" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-4924, -2740)
+
+[node name="cube147" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6349, -3257)
+
+[node name="cube107" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6300, -3914)
+
+[node name="cube89" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6383, -3869)
+
+[node name="cube74" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6128, -4648)
+
+[node name="cube81" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6047, -4602)
+
+[node name="cube73" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6030, -5318)
+
+[node name="cube218" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5242, -4501)
+
+[node name="cube55" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6519, -4884)
+
+[node name="cube56" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6518, -4979)
+
+[node name="cube60" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6928, -4752)
+
+[node name="cube53" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6683, -4791)
+
+[node name="cube63" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7008, -4707)
+
+[node name="cube67" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6928, -4938)
+
+[node name="cube58" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6683, -4881)
+
+[node name="cube30" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7105, -3921)
+
+[node name="cube64" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7007, -4702)
+
+[node name="cube68" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6929, -5023)
+
+[node name="cube3" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-7940, -3991)
+
+[node name="cube62" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7089, -4655)
+
+[node name="cube5" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-2806, -1135)
+
+[node name="cube225" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-876, -1242)
+
+[node name="cube80" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6045, -4702)
+
+[node name="cube4" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-2924, -1068)
+
+[node name="cube209" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-2543, -1375)
+
+[node name="cube226" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-2015, -858)
+
+[node name="cube227" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(319, -1226)
+
+[node name="cube6" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2765, -1062)
+
+[node name="cube205" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3944, -2006)
+
+[node name="cube197" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3121, -1340)
+
+[node name="cube201" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3630, -1319)
+
+[node name="cube199" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2304, -1322)
+
+[node name="cube11" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7904, -3922)
+
+[node name="cube12" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7823, -3876)
+
+[node name="cube13" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7743, -3829)
+
+[node name="cube14" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7351, -3325)
+
+[node name="cube25" parent="cube14" instance=ExtResource("21_w86x6")]
+position = Vector2(-36, -70)
+
+[node name="cube26" parent="cube14" instance=ExtResource("21_w86x6")]
+position = Vector2(-36, -70)
+
+[node name="cube21" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6905, -3301)
+
+[node name="cube75" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6905, -3301)
+
+[node name="cube23" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7270, -3279)
+
+[node name="cube72" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5858, -2943)
+
+[node name="cube111" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5779, -2898)
+
+[node name="cube112" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5698, -2851)
+
+[node name="cube113" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5618, -2805)
+
+[node name="cube117" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5938, -2897)
+
+[node name="cube114" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5858, -2852)
+
+[node name="cube115" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5778, -2805)
+
+[node name="cube116" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5859, -2758)
+
+[node name="cube118" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5698, -2761)
+
+[node name="cube119" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5619, -2716)
+
+[node name="cube120" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5538, -2669)
+
+[node name="treeA" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-3265, -6740)
+
+[node name="treeA3" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1977, -6257)
+
+[node name="treeA16" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1977, -6257)
+
+[node name="treeA28" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1977, -6257)
+
+[node name="treeA29" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1229, -5560)
+
+[node name="treeA30" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1627, -4969)
+
+[node name="treeA31" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-3383, -4595)
+
+[node name="treeA32" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2640, -4541)
+
+[node name="treeA8" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-3844, -6495)
+
+[node name="treeA14" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4060, -6441)
+
+[node name="treeA12" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4286, -6316)
+
+[node name="treeA18" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4939, -5966)
+
+[node name="treeA23" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-5052, -5760)
+
+[node name="treeA19" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4908, -5733)
+
+[node name="treeA20" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-5383, -5461)
+
+[node name="treeA13" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4145, -6248)
+
+[node name="treeA7" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1727, -6146)
+
+[node name="treeA4" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2645, -6648)
+
+[node name="treeA11" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2397, -6611)
+
+[node name="treeA17" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2293, -6486)
+
+[node name="treeA5" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2550, -6516)
+
+[node name="treeA10" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1914, -6086)
+
+[node name="treeA26" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1464, -5914)
+
+[node name="treeA27" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-1617, -5802)
+
+[node name="treeA6" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2963, -6865)
+
+[node name="treeA25" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-2963, -6865)
+
+[node name="cube121" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5458, -2623)
+
+[node name="cube122" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5778, -2715)
+
+[node name="cube123" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5698, -2670)
+
+[node name="cube124" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5618, -2623)
+
+[node name="cube125" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5699, -2576)
+
+[node name="cube158" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5699, -2576)
+
+[node name="cube159" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5132, -2439)
+
+[node name="cube160" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5132, -2347)
+
+[node name="cube169" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5536, -2393)
+
+[node name="cube161" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5054, -2301)
+
+[node name="cube162" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5129, -2256)
+
+[node name="cube163" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5129, -2164)
+
+[node name="cube178" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-4512, -1872)
+
+[node name="cube181" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-4352, -1874)
+
+[node name="cube183" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3870, -1559)
+
+[node name="cube195" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-4028, -1560)
+
+[node name="cube196" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3201, -1300)
+
+[node name="cube220" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-1559, 186)
+
+[node name="cube186" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3622, -1611)
+
+[node name="cube203" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3376, -1746)
+
+[node name="cube194" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-4025, -1965)
+
+[node name="cube187" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3458, -1610)
+
+[node name="cube188" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-3456, -1517)
+
+[node name="cube171" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-4966, -2715)
+
+[node name="cube126" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6705, -3325)
+
+[node name="cube127" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6626, -3280)
+
+[node name="cube128" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6545, -3233)
+
+[node name="cube129" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6465, -3187)
+
+[node name="cube130" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6785, -3279)
+
+[node name="cube131" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6705, -3234)
+
+[node name="cube132" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6625, -3187)
+
+[node name="cube133" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6706, -3140)
+
+[node name="cube20" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7027, -3232)
+
+[node name="cube37" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7824, -4331)
+
+[node name="cube31" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7902, -4285)
+
+[node name="cube134" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5818, -3060)
+
+[node name="cube135" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5739, -3012)
+
+[node name="cube136" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-5660, -2966)
+
+[node name="cube137" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6428, -3119)
+
+[node name="cube33" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7902, -4378)
+
+[node name="cube38" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7902, -4378)
+
+[node name="cube83" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5722, -4513)
+
+[node name="cube213" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5868, -5343)
+
+[node name="cube214" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5159, -4460)
+
+[node name="cube228" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5226, -5354)
+
+[node name="cube215" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6111, -5279)
+
+[node name="cube216" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6192, -5235)
+
+[node name="cube217" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-6272, -5190)
+
+[node name="cube84" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5643, -4467)
+
+[node name="cube85" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5563, -4419)
+
+[node name="cube24" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-7190, -3232)
+
+[node name="cube88" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5564, -4509)
+
+[node name="cube110" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5805, -4734)
+
+[node name="cube211" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5805, -4734)
+
+[node name="cube229" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5149, -5301)
+
+[node name="cube230" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5230, -5255)
+
+[node name="cube212" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5707, -5332)
+
+[node name="cube1" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7665, -3777)
+
+[node name="cube45" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7665, -3870)
+
+[node name="cube97" parent="." instance=ExtResource("33_v5470")]
+position = Vector2(-5562, -4333)
+
+[node name="cube149" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5622, -2890)
+
+[node name="cube153" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5699, -2847)
+
+[node name="cube154" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5538, -2572)
+
+[node name="cube157" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5295, -2712)
+
+[node name="cube164" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5458, -2342)
+
+[node name="cube170" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4887, -2664)
+
+[node name="cube174" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4838, -1958)
+
+[node name="cube175" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4757, -1912)
+
+[node name="cube176" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4676, -1865)
+
+[node name="cube177" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4596, -1818)
+
+[node name="cube179" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4433, -1817)
+
+[node name="cube180" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4353, -1770)
+
+[node name="cube184" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4353, -1770)
+
+[node name="cube185" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3702, -1834)
+
+[node name="cube204" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3377, -1836)
+
+[node name="cube200" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3952, -1506)
+
+[node name="cube191" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-4566, -2477)
+
+[node name="cube189" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3458, -1604)
+
+[node name="cube202" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3458, -1604)
+
+[node name="cube222" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2813, -2356)
+
+[node name="cube198" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-3873, -1460)
+
+[node name="cube165" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6103, -2890)
+
+[node name="cube166" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5621, -2343)
+
+[node name="cube167" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5377, -2481)
+
+[node name="cube168" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5296, -2620)
+
+[node name="cube150" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5703, -3029)
+
+[node name="cube151" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5939, -2707)
+
+[node name="cube172" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-6107, -3300)
+
+[node name="cube152" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5863, -3213)
+
+[node name="cube155" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6653, -2944)
+
+[node name="cube173" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-5863, -3305)
+
+[node name="cube156" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6706, -3320)
+
+[node name="treeA21" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-6263, -5150)
+
+[node name="treeA22" parent="." instance=ExtResource("37_jh1ep")]
+position = Vector2(-4989, -5557)
+
+[node name="cube15" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-7111, -3179)
+
+[node name="cube91" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6541, -3500)
+
+[node name="cube92" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6542, -3590)
+
+[node name="cube93" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6704, -3684)
+
+[node name="cube98" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6948, -3457)
+
+[node name="cube99" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-6785, -3641)
+
+[node name="cube7" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-2503, -1306)
+
+[node name="cube223" parent="." instance=ExtResource("21_w86x6")]
+position = Vector2(-892, -2258)
+
+[node name="piramida" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-7740, -4567)
+
+[node name="tree58" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-668, 75)
+
+[node name="paint3" parent="." instance=ExtResource("10_r86ft")]
+position = Vector2(-932, -930)
+
+[node name="tree59" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-1871, -179)
+
+[node name="tree60" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-1100, -256)
+
+[node name="tree61" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-1749, -119)
+
+[node name="tree62" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-1583, -511)
+
+[node name="tree63" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-1444, -393)
+
+[node name="tree64" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-1296, -191)
+
+[node name="tree65" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-1039, 70)
+
+[node name="tree70" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-543, 209)
+
+[node name="tree78" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-378, -190)
+
+[node name="tree66" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-1889, -763)
+
+[node name="tree75" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-866, -1070)
+
+[node name="tree76" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-743, -880)
+
+[node name="tree79" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(625, -901)
+
+[node name="tree80" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(418, -804)
+
+[node name="tree72" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-2426, -759)
+
+[node name="tree71" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-1424, -135)
+
+[node name="tree69" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(-1112, 275)
+
+[node name="tree57" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(-4399, -1685)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="piramida4" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-6702, -3782)
+
+[node name="piramida13" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-5619, -3171)
+
+[node name="piramida14" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-4271, -2284)
+
+[node name="piramida15" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-3375, -1933)
+
+[node name="piramida16" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-2843, -1021)
+
+[node name="piramida18" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-2843, -1021)
+
+[node name="piramida19" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-1227, -2242)
+
+[node name="piramida6" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-7333, -4614)
+
+[node name="piramida2" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-7821, -4524)
+
+[node name="piramida8" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-7339, -4615)
+
+[node name="piramida10" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-4647, -2718)
+
+[node name="piramida11" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-4756, -2013)
+
+[node name="piramida12" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-2926, -1257)
+
+[node name="piramida20" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-370, -2297)
+
+[node name="piramida9" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-6950, -3188)
+
+[node name="piramida7" parent="." instance=ExtResource("53_khn4f")]
+position = Vector2(-6681, -4979)
+
+[node name="cube208" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2225, -1276)
+
+[node name="tree77" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(1129, 348)
+
+[node name="cube206" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2546, -1367)
+
+[node name="cube207" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2226, -1367)
+
+[node name="cube224" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-202, -1331)
+
+[node name="cube219" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-1481, 239)
+
+[node name="cube221" parent="." instance=ExtResource("35_20j00")]
+position = Vector2(-2455, -287)
+
+[node name="bush62" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-2145, -1227)
+
+[node name="bush69" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-2186, -1209)
+
+[node name="bush71" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-3891, -1407)
+
+[node name="bush70" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-610, -2744)
+
+[node name="bush63" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-3265, -1620)
+
+[node name="bush64" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-4719, -1803)
+
+[node name="bush65" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-5494, -2287)
+
+[node name="bush66" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-4724, -2487)
+
+[node name="bush67" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-4675, -2458)
+
+[node name="bush68" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(-4616, -2427)
+
+[node name="bush15" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-2391, -1243)
+
+[node name="bush17" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-1087, -2189)
+
+[node name="bush18" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-369, -1312)
+
+[node name="bush21" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(989, 417)
+
+[node name="bush19" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(368, -1775)
+
+[node name="bush20" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(476, -1863)
+
+[node name="bush16" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-4099, -1884)
+
+[node name="piramida3" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-6046, -4890)
+
+[node name="piramida17" parent="." instance=ExtResource("54_hjec7")]
+position = Vector2(-5546, -5343)
+
+[node name="pencil3" parent="." instance=ExtResource("28_cvn1p")]
+position = Vector2(-5950.9995, -5288.9995)
+rotation = 2.1056035
+
+[node name="vegetation 3" type="Node2D" parent="."]
+position = Vector2(2351, -2219)
+
+[node name="cube222" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-4696, -539)
+
+[node name="lake" type="Sprite2D" parent="vegetation 3/cube222"]
+position = Vector2(-731, -1198)
+scale = Vector2(0.5574205, 0.5574205)
+texture = ExtResource("55_wm4qe")
+
+[node name="cube223" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-3627, -772)
+
+[node name="tree16" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4346, -501)
+
+[node name="tree23" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4346, -501)
+
+[node name="tree17" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4570, -460)
+
+[node name="tree21" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4570, -460)
+
+[node name="tree26" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4236, -10)
+
+[node name="tree22" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4628, -275)
+
+[node name="tree18" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-3797, -820)
+
+[node name="tree56" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-3935, -798)
+
+[node name="tree102" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-5338, -2305)
+
+[node name="tree103" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4301, -1797)
+
+[node name="tree73" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4074, -25)
+
+[node name="pencil" parent="vegetation 3" instance=ExtResource("28_cvn1p")]
+position = Vector2(-3740, 191)
+
+[node name="tree57" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4154, -808)
+
+[node name="tree58" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-6168, -100)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree59" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4093, -726)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree79" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4994, -395)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree67" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4417, 19)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree68" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4103, 112)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree27" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4236, -10)
+
+[node name="tree29" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-3186, -613)
+
+[node name="tree31" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-2817, -446)
+
+[node name="tree69" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4417, 19)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree70" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4103, 112)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree81" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3694, 31)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree82" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3870, 136)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree83" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2860, -276)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree84" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3036, -171)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree85" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2874, -62)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree86" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3078, 43)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree77" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4462, 457)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree78" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4148, 550)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree28" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4033, -502)
+
+[node name="tree71" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4214, -473)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree94" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4485, -1698)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree97" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4862, -2286)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree99" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5580, -2301)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree98" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4562, -2227)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree104" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4562, -2227)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree95" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5463, -2214)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree96" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4734, -2178)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree72" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3900, -380)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree75" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3900, -380)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree80" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3900, -380)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree76" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3378, -590)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree74" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3570, -537)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree62" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5564, 569)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree87" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4342, 710)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree88" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-3099, 2441)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree89" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2412, 2073)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree90" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2563, 2163)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree92" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2595, 1136)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree105" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2595, 1136)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree107" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2595, 1136)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree93" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2746, 1226)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree106" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2746, 1226)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree91" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-2397, 2314)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree63" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5049, 170)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree64" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4946, 255)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree65" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4708, 310)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree66" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4591, 388)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree19" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-5657, -62)
+
+[node name="tree20" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-5881, -21)
+
+[node name="tree61" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5404, -287)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree60" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5962, 39)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="treeA33" parent="vegetation 3" instance=ExtResource("43_7gtwk")]
+position = Vector2(-5293, -2171)
+
+[node name="treeA34" parent="vegetation 3" instance=ExtResource("43_7gtwk")]
+position = Vector2(-3620, -2385)
+
+[node name="tree100" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-5737, -1060)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="tree101" parent="vegetation 3" instance=ExtResource("19_ox5hv")]
+position = Vector2(-4656, -1571)
+rotation = 3.1415925
+scale = Vector2(1, -1)
+
+[node name="bush17" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1240, 121)
+
+[node name="bush18" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1116, 164)
+
+[node name="bush19" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1514, 364)
+
+[node name="bush20" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1606, 426)
+
+[node name="bush24" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1370, 401)
+
+[node name="bush21" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1476, 398)
+
+[node name="tree77" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-1958, -786)
+
+[node name="tree78" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-1128, -610)
+
+[node name="tree80" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-304, 27)
+
+[node name="tree81" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-304, 27)
+
+[node name="tree82" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-304, 27)
+
+[node name="tree83" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-304, 27)
+
+[node name="tree84" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-571, 110)
+
+[node name="tree79" parent="vegetation 3/bush21" instance=ExtResource("18_1behd")]
+position = Vector2(-1743, -248)
+
+[node name="bush22" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1454, 461)
+
+[node name="cube202" parent="vegetation 3" instance=ExtResource("33_v5470")]
+position = Vector2(-4783, -180)
+
+[node name="cube203" parent="vegetation 3" instance=ExtResource("33_v5470")]
+position = Vector2(-5409, -185)
+
+[node name="cube204" parent="vegetation 3" instance=ExtResource("33_v5470")]
+position = Vector2(-5327, -139)
+
+[node name="bush26" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1816, 709)
+
+[node name="bush29" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1592, 714)
+
+[node name="bush27" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1726, 779)
+
+[node name="bush28" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-1618, 811)
+
+[node name="bush70" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-1239, 159)
+
+[node name="bush71" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-989, 183)
+
+[node name="tree24" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-5094, 366)
+
+[node name="tree25" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4654, 498)
+
+[node name="bush65" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-2591, 1236)
+
+[node name="bush66" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-2243, 1405)
+
+[node name="bush67" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-2010, 1064)
+
+[node name="bush68" parent="vegetation 3" instance=ExtResource("22_03uv3")]
+position = Vector2(-1917, 706)
+
+[node name="tree30" parent="vegetation 3" instance=ExtResource("18_1behd")]
+position = Vector2(-4145, 762)
+
+[node name="bush23" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-2276, 995)
+
+[node name="bush25" parent="vegetation 3" instance=ExtResource("20_l0awq")]
+position = Vector2(-2172, 1053)
+
+[node name="cube228" parent="vegetation 3/bush25" instance=ExtResource("21_w86x6")]
+position = Vector2(-4648, -2698)
+
+[node name="paint6" parent="vegetation 3" instance=ExtResource("56_8ospn")]
+position = Vector2(-5802, 779)
+
+[node name="bush3" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-7109, -174)
+
+[node name="paint2" parent="vegetation 3" instance=ExtResource("8_t0c3e")]
+position = Vector2(-4360, 1621)
+
+[node name="paint4" parent="vegetation 3" instance=ExtResource("8_t0c3e")]
+position = Vector2(-8298, -1638)
+
+[node name="bush2" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-8177, -1649)
+
+[node name="bush4" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-4350, -1585)
+
+[node name="cube228" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-6221, -1059)
+
+[node name="cube230" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-6141, -1013)
+
+[node name="cube231" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-5605, -958)
+
+[node name="cube229" parent="vegetation 3" instance=ExtResource("35_20j00")]
+position = Vector2(-6303, -1013)
+
+[node name="bush5" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-6718, -1531)
+
+[node name="bush6" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-6753, -1411)
+
+[node name="bush7" parent="vegetation 3" instance=ExtResource("57_a366k")]
+position = Vector2(-6565, -1448)
+
+[node name="scribble1" parent="." instance=ExtResource("58_xu0u0")]
+position = Vector2(-6388, -3193)
+
+[node name="scribble2" parent="." instance=ExtResource("12_oswrw")]
+position = Vector2(-5397, -4571)
+
+[node name="bigarea" type="Sprite2D" parent="."]
+
+[node name="bush1" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(393, -4824)
+
+[node name="bush2" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-509, -3359)
+
+[node name="bush8" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(-818, -3605)
+
+[node name="bush3" parent="." instance=ExtResource("20_l0awq")]
+position = Vector2(1885, -3643)
+
+[node name="paint_cap" parent="." instance=ExtResource("30_4wspn")]
+position = Vector2(-4515, -4024)
+
+[node name="paint5" parent="." instance=ExtResource("9_kxjnq")]
+position = Vector2(-4352, -2064)
+
+[node name="bush4" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(887, -2947)
+
+[node name="bush9" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(970, -2889)
+
+[node name="bush10" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(882, -2889)
+
+[node name="bush5" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(2823, -3303)
+
+[node name="bush6" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(519, -4837)
+
+[node name="bush7" parent="." instance=ExtResource("22_03uv3")]
+position = Vector2(67, -3184)
+
+[node name="plant25" parent="." instance=ExtResource("51_f7dgg")]
+position = Vector2(1697, -2622)
+
+[node name="plant26" parent="." instance=ExtResource("50_o8nos")]
+position = Vector2(1733, -2610)
+
+[node name="plant27" parent="." instance=ExtResource("45_feh5d")]
+position = Vector2(-2099, -2584)
+
+[node name="plant28" parent="." instance=ExtResource("47_6ydic")]
+position = Vector2(-1458, -2918)
+
+[node name="plant29" parent="." instance=ExtResource("17_o3n4r")]
+position = Vector2(-1824, -3911)
+
+[node name="plant30" parent="." instance=ExtResource("46_p4h8u")]
+position = Vector2(-3111, -2335)
+
+[node name="rock1" parent="." instance=ExtResource("4_v7dgx")]
+position = Vector2(497, -3652)
+
+[node name="rock3" parent="." instance=ExtResource("59_ynqml")]
+position = Vector2(3315, -2988)
+
+[node name="rock4" parent="." instance=ExtResource("60_j634w")]
+position = Vector2(3366, -3039)
+
+[node name="rock6" parent="." instance=ExtResource("61_0a6ub")]
+position = Vector2(2206, -2200)
+
+[node name="rock7" parent="." instance=ExtResource("6_o1gwn")]
+position = Vector2(407, -3644)
+
+[node name="scribble4" parent="." instance=ExtResource("62_yn021")]
+position = Vector2(-4198, -2205)
+
+[node name="plant31" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(-2627, -2395)
+
+[node name="scribble5" parent="." instance=ExtResource("62_yn021")]
+position = Vector2(948, 1044)
+
+[node name="plant32" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(-2100, -3704)
+
+[node name="plant33" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(-2389, -3678)
+
+[node name="plant34" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(-2431, -3612)
+
+[node name="plant35" parent="." instance=ExtResource("7_7jdrg")]
+position = Vector2(-1368, -3741)
+
+[node name="tree1" parent="." instance=ExtResource("18_1behd")]
+position = Vector2(2870, 1418)
+scale = Vector2(0.74635196, 1.12204)
+
+[node name="tree2" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(2326, 963)
+
+[node name="tree3" parent="." instance=ExtResource("19_ox5hv")]
+position = Vector2(2487, 1114.0001)
+scale = Vector2(1.3029394, 0.9942032)

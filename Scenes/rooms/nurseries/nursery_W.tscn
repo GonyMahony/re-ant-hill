@@ -1,0 +1,165 @@
+[gd_scene load_steps=24 format=3 uid="uid://bxkhk68nw4dlf"]
+
+[ext_resource type="Script" uid="uid://3ugwl7hub5eu" path="res://Scripts/room.gd" id="1_x5m83"]
+[ext_resource type="PackedScene" uid="uid://gl42iurx0r8d" path="res://Scenes/level design/terrain_rectangle.tscn" id="2_256t2"]
+[ext_resource type="PackedScene" uid="uid://dmollusy6dodq" path="res://Scenes/level design/walls_rectangle.tscn" id="3_oodn0"]
+[ext_resource type="PackedScene" uid="uid://1uobr5mjx3d0" path="res://Scenes/level design/door_north.tscn" id="4_uw0bg"]
+[ext_resource type="PackedScene" uid="uid://b50fcrcf248pp" path="res://Scenes/level design/door_south.tscn" id="5_xrg3l"]
+[ext_resource type="PackedScene" uid="uid://daiq3qmbcmlyj" path="res://Scenes/level design/door_east.tscn" id="6_wlmy4"]
+[ext_resource type="PackedScene" uid="uid://bqq3a24anqoae" path="res://Scenes/level design/door_west.tscn" id="7_fow7h"]
+[ext_resource type="PackedScene" uid="uid://u7piil3xi02c" path="res://Scenes/map_generator.tscn" id="8_37dxd"]
+[ext_resource type="PackedScene" uid="uid://dv0dsc1u2ealr" path="res://Scenes/level design/nursery.tscn" id="9_6g5rf"]
+[ext_resource type="PackedScene" uid="uid://c7tucv06dir7p" path="res://Scenes/enemy.tscn" id="10_6g5rf"]
+[ext_resource type="PackedScene" uid="uid://ynid5vi3tdfn" path="res://Scenes/Player/player.tscn" id="11_i235q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_of7bs"]
+size = Vector2(30.209827, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bct23"]
+size = Vector2(36.831486, 34.204308)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l5krk"]
+size = Vector2(19.054073, 16.636623)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r4x7e"]
+size = Vector2(22.579014, 28.930695)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v310t"]
+size = Vector2(20.047398, 13.047675)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s4hcj"]
+size = Vector2(16.937202, 17.500801)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t84hy"]
+size = Vector2(31.172089, 42.930935)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jliad"]
+size = Vector2(28.225464, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pccy6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o4ei3"]
+size = Vector2(28.391068, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qsm1c"]
+size = Vector2(22.65213, 27.866898)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqi7j"]
+size = Vector2(116.47487, 313)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_x5m83")
+
+[node name="rectangle" type="Node2D" parent="."]
+
+[node name="terrain1" parent="rectangle" instance=ExtResource("2_256t2")]
+position = Vector2(960, 540)
+
+[node name="WallsRectangle" parent="rectangle" instance=ExtResource("3_oodn0")]
+position = Vector2(960, 540)
+
+[node name="doors_rectangle" type="Node2D" parent="rectangle"]
+
+[node name="door north" parent="rectangle/doors_rectangle" instance=ExtResource("4_uw0bg")]
+visible = false
+position = Vector2(944, 96)
+
+[node name="door south" parent="rectangle/doors_rectangle" instance=ExtResource("5_xrg3l")]
+visible = false
+position = Vector2(938, 1004)
+
+[node name="door east" parent="rectangle/doors_rectangle" instance=ExtResource("6_wlmy4")]
+visible = false
+position = Vector2(1826, 531)
+
+[node name="door west" parent="rectangle/doors_rectangle" instance=ExtResource("7_fow7h")]
+position = Vector2(90, 525)
+
+[node name="collision" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collision"]
+position = Vector2(585, 138)
+scale = Vector2(32.17496, 4.285013)
+shape = SubResource("RectangleShape2D_of7bs")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="collision"]
+position = Vector2(144.39584, 261.41516)
+scale = Vector2(3.1166725, 11.367875)
+shape = SubResource("RectangleShape2D_bct23")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="collision"]
+position = Vector2(133.50742, 867)
+scale = Vector2(5.3014827, 21.398571)
+shape = SubResource("RectangleShape2D_l5krk")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="collision"]
+position = Vector2(571, 989.68097)
+scale = Vector2(45.70616, 3.0638053)
+shape = SubResource("RectangleShape2D_r4x7e")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="collision"]
+position = Vector2(1471.9905, 139.99998)
+scale = Vector2(42.59811, 6.2846456)
+shape = SubResource("RectangleShape2D_v310t")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="collision"]
+position = Vector2(1456.5409, 989.5)
+scale = Vector2(46.116337, -5.085484)
+shape = SubResource("RectangleShape2D_s4hcj")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="collision"]
+position = Vector2(1798.4999, 413.5)
+scale = Vector2(3.1117566, 15.02413)
+shape = SubResource("RectangleShape2D_t84hy")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="collision"]
+position = Vector2(1796.5396, 852)
+scale = Vector2(3.2920988, 14.83525)
+shape = SubResource("RectangleShape2D_jliad")
+
+[node name="Loading_Zones" type="Node2D" parent="."]
+
+[node name="North" type="Area2D" parent="Loading_Zones"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Loading_Zones/North"]
+position = Vector2(926, 49.000008)
+scale = Vector2(19.088322, 5.0962195)
+shape = SubResource("RectangleShape2D_pccy6")
+
+[node name="South" type="Area2D" parent="Loading_Zones"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Loading_Zones/South"]
+position = Vector2(927.2415, 1045)
+scale = Vector2(12.4516945, 3.6992338)
+shape = SubResource("RectangleShape2D_o4ei3")
+
+[node name="East" type="Area2D" parent="Loading_Zones"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Loading_Zones/East"]
+position = Vector2(1867.1838, 561.9112)
+scale = Vector2(4.6632576, 11.417762)
+shape = SubResource("RectangleShape2D_qsm1c")
+
+[node name="West" type="Area2D" parent="Loading_Zones"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Loading_Zones/West"]
+position = Vector2(74, 556)
+shape = SubResource("RectangleShape2D_hqi7j")
+
+[node name="map generator" parent="." instance=ExtResource("8_37dxd")]
+
+[node name="Cosmetics" type="Node2D" parent="."]
+
+[node name="nursery" parent="Cosmetics" instance=ExtResource("9_6g5rf")]
+position = Vector2(952, 556)
+
+[node name="Enemy" parent="." instance=ExtResource("10_6g5rf")]
+position = Vector2(1487, 376)
+
+[node name="player" parent="." instance=ExtResource("11_i235q")]
+position = Vector2(542, 487)
+
+[connection signal="area_entered" from="Loading_Zones/North" to="." method="_on_north_area_entered"]
+[connection signal="area_entered" from="Loading_Zones/South" to="." method="_on_south_area_entered"]
+[connection signal="area_entered" from="Loading_Zones/East" to="." method="_on_east_area_entered"]
+[connection signal="area_entered" from="Loading_Zones/West" to="." method="_on_west_area_entered"]

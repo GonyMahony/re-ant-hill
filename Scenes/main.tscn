@@ -1,0 +1,791 @@
+[gd_scene load_steps=47 format=3 uid="uid://d3ir376df04gd"]
+
+[ext_resource type="Script" uid="uid://b5fav3r75k1a0" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://cckdk2g3i3ler" path="res://Scenes/world.tscn" id="4_21xkr"]
+[ext_resource type="PackedScene" uid="uid://ynid5vi3tdfn" path="res://Scenes/Player/player.tscn" id="4_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://bedadj7jnw1qi" path="res://Scenes/questHUD.tscn" id="4_kry3j"]
+[ext_resource type="Texture2D" uid="uid://bs7donwlccsrv" path="res://assets/character/particle.png" id="5_kry3j"]
+[ext_resource type="Script" uid="uid://vwmflbsatxm2" path="res://Scenes/game_over_effect.gd" id="6_6bp64"]
+[ext_resource type="Shader" uid="uid://b71w8ocbhaqu5" path="res://assets/materials/game_over_shader.gdshader" id="7_344ge"]
+[ext_resource type="PackedScene" uid="uid://c7tucv06dir7p" path="res://Scenes/enemy.tscn" id="8_344ge"]
+[ext_resource type="PackedScene" uid="uid://cprlothmsdsg3" path="res://Scenes/world_assets/ground_unf_2.tscn" id="8_wsu2k"]
+[ext_resource type="PackedScene" uid="uid://b1ejugddc2yrl" path="res://Scenes/world_assets/ground_unf_3.tscn" id="9_k12tt"]
+[ext_resource type="PackedScene" uid="uid://dc7hk231nkqdo" path="res://Scenes/world_assets/tree_a_2.tscn" id="10_h1bgf"]
+[ext_resource type="PackedScene" uid="uid://dq5ndef1s4l43" path="res://Scenes/world_assets/tree_a.tscn" id="11_b3802"]
+[ext_resource type="PackedScene" uid="uid://bgtv8qhg6cuw2" path="res://Scenes/world_assets/ground_unf.tscn" id="12_fevyy"]
+[ext_resource type="PackedScene" uid="uid://d0b843otlxjic" path="res://Scenes/world_assets/house.tscn" id="12_k12tt"]
+[ext_resource type="PackedScene" uid="uid://ctqc55ipph623" path="res://Scenes/world_assets/ground_unf_4.tscn" id="13_hibaj"]
+[ext_resource type="PackedScene" uid="uid://vey5ftamlc7h" path="res://Scenes/world_assets/ground_unf_5.tscn" id="14_pdsj5"]
+[ext_resource type="Texture2D" uid="uid://ftngscjk1npv" path="res://assets/world/lakeruined.png" id="15_ee4r6"]
+[ext_resource type="Script" uid="uid://fin5elwocx8m" path="res://Scripts/music_manager.gd" id="18_b3802"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8gbba"]
+size = Vector2(88, 20)
+
+[sub_resource type="Gradient" id="Gradient_21xkr"]
+offsets = PackedFloat32Array(0, 0.12548512, 0.33117723, 0.8214748)
+colors = PackedColorArray(1, 1, 1, 1, 0.6259816, 0.6149138, 1, 1, 0.37525293, 0.10673136, 0.15659419, 1, 0.015492093, 0.0044063404, 0.006464897, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_6bp64"]
+gradient = SubResource("Gradient_21xkr")
+
+[sub_resource type="Curve" id="Curve_344ge"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9974969, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ynf5e"]
+curve = SubResource("Curve_344ge")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hptm8"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 180.0
+initial_velocity_min = 256.50998
+initial_velocity_max = 456.50998
+angular_velocity_min = -200.00002
+angular_velocity_max = 199.99998
+orbit_velocity_min = -1.5
+orbit_velocity_max = 1.5000001
+radial_velocity_min = 13.539977
+radial_velocity_max = 276.81998
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_ynf5e")
+color = Color(0.85835797, 0.8364091, 0.93417853, 1)
+color_ramp = SubResource("GradientTexture1D_6bp64")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6bp64"]
+shader = ExtResource("7_344ge")
+shader_parameter/fade = 0.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wsu2k"]
+normal = Vector2(-0.4856429, -0.87415725)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_k12tt"]
+normal = Vector2(0.48564294, 0.87415725)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_h1bgf"]
+normal = Vector2(-0.5368755, 0.8436615)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_b3802"]
+normal = Vector2(0.4913212, -0.8709785)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wsu2k"]
+radius = 97.0
+height = 424.0
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_wsu2k"]
+points = PackedVector2Array(-202, -68, 26, -252, 208, -316, 264, -526, 1059, 119, 642, 266, 434, 301, 90, 309, -154, 413, -434, 475, -605, 499, -946, 539, -1116, 517, -665, 326, -525, 110)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_k12tt"]
+radius = 16.0
+height = 66.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_h1bgf"]
+radius = 17.451904
+height = 480.66357
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b3802"]
+radius = 33.0
+height = 310.91162
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fevyy"]
+radius = 27.073973
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hibaj"]
+size = Vector2(550.30396, 94.09271)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fevyy"]
+radius = 47.0
+height = 265.00293
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hibaj"]
+radius = 291.61035
+height = 1053.1674
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pdsj5"]
+radius = 233.94702
+height = 747.2539
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ee4r6"]
+radius = 497.0039
+height = 1015.8906
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gt3je"]
+size = Vector2(230.89844, 798.82666)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3pmx8"]
+radius = 439.39618
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u50mg"]
+radius = 329.0
+height = 1033.0381
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cbgmd"]
+radius = 141.0
+height = 664.041
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h1bgf"]
+radius = 114.97826
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k12tt"]
+
+[node name="MainLevel" type="Node2D" node_paths=PackedStringArray("overlay_wave_1", "overlay_wave_2", "overlay_wave_3")]
+script = ExtResource("1_8gbba")
+overlay_wave_1 = [NodePath("clusters/cluster1"), NodePath("clusters/cluster2"), NodePath("clusters/cluster3"), NodePath("clusters/cluster7")]
+overlay_wave_2 = [NodePath("clusters/cluster4"), NodePath("clusters/cluster5"), NodePath("clusters/cluster10"), NodePath("clusters/cluster8")]
+overlay_wave_3 = [NodePath("clusters/cluster6"), NodePath("clusters/cluster9")]
+
+[node name="World" parent="." instance=ExtResource("4_21xkr")]
+position = Vector2(-1850, 2460)
+metadata/_edit_lock_ = true
+
+[node name="clusters" type="Node2D" parent="."]
+metadata/_edit_lock_ = true
+
+[node name="cluster1" type="Node2D" parent="clusters"]
+position = Vector2(-1849, 2460)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster1"]
+position = Vector2(5623, -636)
+
+[node name="groundUnf2" parent="clusters/cluster1" instance=ExtResource("8_wsu2k")]
+position = Vector2(4683, -469)
+
+[node name="groundUnf3" parent="clusters/cluster1" instance=ExtResource("9_k12tt")]
+position = Vector2(4681, -629)
+
+[node name="treeA2" parent="clusters/cluster1" instance=ExtResource("10_h1bgf")]
+position = Vector2(5550, -1145)
+
+[node name="treeA" parent="clusters/cluster1" instance=ExtResource("11_b3802")]
+position = Vector2(6297, -987)
+
+[node name="groundUnf" parent="clusters/cluster1" instance=ExtResource("12_fevyy")]
+position = Vector2(5705, -781)
+
+[node name="cluster2" type="Node2D" parent="clusters"]
+position = Vector2(-1849, 2460)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster2"]
+position = Vector2(3009, -667)
+
+[node name="treeA4" parent="clusters/cluster2" instance=ExtResource("11_b3802")]
+position = Vector2(3904, -1110)
+
+[node name="treeA3" parent="clusters/cluster2" instance=ExtResource("11_b3802")]
+position = Vector2(3269, -1082)
+
+[node name="treeA" parent="clusters/cluster2" instance=ExtResource("11_b3802")]
+position = Vector2(3005, -858)
+
+[node name="treeA2" parent="clusters/cluster2" instance=ExtResource("10_h1bgf")]
+position = Vector2(3241, -901)
+
+[node name="treeA5" parent="clusters/cluster2" instance=ExtResource("10_h1bgf")]
+position = Vector2(3607, -1039)
+
+[node name="groundUnf4" parent="clusters/cluster2" instance=ExtResource("13_hibaj")]
+position = Vector2(2647, -784)
+
+[node name="groundUnf5" parent="clusters/cluster2" instance=ExtResource("14_pdsj5")]
+position = Vector2(2855, -485)
+
+[node name="groundUnf2" parent="clusters/cluster2" instance=ExtResource("8_wsu2k")]
+position = Vector2(3302, -755)
+
+[node name="cluster3" type="Node2D" parent="clusters"]
+position = Vector2(-1849, 2460)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster3"]
+position = Vector2(954, -379)
+
+[node name="treeA3" parent="clusters/cluster3" instance=ExtResource("11_b3802")]
+position = Vector2(1200, -755)
+
+[node name="treeA" parent="clusters/cluster3" instance=ExtResource("11_b3802")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="clusters/cluster3" instance=ExtResource("10_h1bgf")]
+position = Vector2(807, -860)
+
+[node name="treeA2" parent="clusters/cluster3" instance=ExtResource("10_h1bgf")]
+position = Vector2(1001, -729)
+
+[node name="groundUnf4" parent="clusters/cluster3" instance=ExtResource("13_hibaj")]
+position = Vector2(1186, -293)
+
+[node name="groundUnf5" parent="clusters/cluster3" instance=ExtResource("14_pdsj5")]
+position = Vector2(616, -409)
+
+[node name="cluster4" type="Node2D" parent="clusters"]
+position = Vector2(-3500, 1612)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster4"]
+position = Vector2(455, -544)
+
+[node name="treeA3" parent="clusters/cluster4" instance=ExtResource("11_b3802")]
+position = Vector2(1200, -755)
+
+[node name="treeA" parent="clusters/cluster4" instance=ExtResource("11_b3802")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="clusters/cluster4" instance=ExtResource("10_h1bgf")]
+position = Vector2(663, -993)
+
+[node name="treeA2" parent="clusters/cluster4" instance=ExtResource("10_h1bgf")]
+position = Vector2(1725, -215)
+
+[node name="groundUnf4" parent="clusters/cluster4" instance=ExtResource("13_hibaj")]
+position = Vector2(1027, -622)
+
+[node name="groundUnf5" parent="clusters/cluster4" instance=ExtResource("14_pdsj5")]
+position = Vector2(409, -708)
+
+[node name="groundUnf6" parent="clusters/cluster4" instance=ExtResource("13_hibaj")]
+position = Vector2(290, -195)
+
+[node name="cluster5" type="Node2D" parent="clusters"]
+position = Vector2(-3500, 1612)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster5"]
+position = Vector2(2911, -1633)
+
+[node name="treeA3" parent="clusters/cluster5" instance=ExtResource("11_b3802")]
+position = Vector2(3278, -1046)
+
+[node name="treeA" parent="clusters/cluster5" instance=ExtResource("11_b3802")]
+position = Vector2(1382, -677)
+
+[node name="treeA4" parent="clusters/cluster5" instance=ExtResource("10_h1bgf")]
+position = Vector2(2904, -1238)
+
+[node name="treeA2" parent="clusters/cluster5" instance=ExtResource("10_h1bgf")]
+position = Vector2(3002, -1313)
+
+[node name="groundUnf4" parent="clusters/cluster5" instance=ExtResource("13_hibaj")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="clusters/cluster5" instance=ExtResource("14_pdsj5")]
+position = Vector2(2797, -2010)
+
+[node name="groundUnf6" parent="clusters/cluster5" instance=ExtResource("13_hibaj")]
+position = Vector2(2453, -1496)
+
+[node name="groundUnf" parent="clusters/cluster5" instance=ExtResource("12_fevyy")]
+position = Vector2(2946, -1650)
+
+[node name="cluster6" type="Node2D" parent="clusters"]
+position = Vector2(-11493, -34)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster6"]
+position = Vector2(2848, -1847)
+
+[node name="treeA3" parent="clusters/cluster6" instance=ExtResource("11_b3802")]
+position = Vector2(2609, -2081)
+
+[node name="treeA" parent="clusters/cluster6" instance=ExtResource("11_b3802")]
+position = Vector2(2902, -2307)
+
+[node name="treeA4" parent="clusters/cluster6" instance=ExtResource("10_h1bgf")]
+position = Vector2(2565, -1267)
+
+[node name="treeA2" parent="clusters/cluster6" instance=ExtResource("10_h1bgf")]
+position = Vector2(1956, -1738)
+
+[node name="groundUnf4" parent="clusters/cluster6" instance=ExtResource("13_hibaj")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="clusters/cluster6" instance=ExtResource("14_pdsj5")]
+position = Vector2(3044, -2035)
+
+[node name="groundUnf6" parent="clusters/cluster6" instance=ExtResource("13_hibaj")]
+position = Vector2(2365, -1796)
+
+[node name="groundUnf" parent="clusters/cluster6" instance=ExtResource("12_fevyy")]
+position = Vector2(2946, -1650)
+
+[node name="treeA5" parent="clusters/cluster6" instance=ExtResource("10_h1bgf")]
+position = Vector2(3714, -2041)
+
+[node name="groundUnf2" parent="clusters/cluster6" instance=ExtResource("12_fevyy")]
+position = Vector2(2788, -1742)
+
+[node name="cluster7" type="Node2D" parent="clusters"]
+position = Vector2(-762, 1902)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster7"]
+position = Vector2(2968, -1657)
+
+[node name="treeA3" parent="clusters/cluster7" instance=ExtResource("11_b3802")]
+position = Vector2(3729, -1463)
+
+[node name="treeA" parent="clusters/cluster7" instance=ExtResource("11_b3802")]
+position = Vector2(2153, -1255)
+
+[node name="treeA4" parent="clusters/cluster7" instance=ExtResource("10_h1bgf")]
+position = Vector2(3030, -1936)
+
+[node name="treeA2" parent="clusters/cluster7" instance=ExtResource("10_h1bgf")]
+position = Vector2(3128, -2011)
+
+[node name="groundUnf4" parent="clusters/cluster7" instance=ExtResource("13_hibaj")]
+position = Vector2(3341, -1871)
+
+[node name="groundUnf5" parent="clusters/cluster7" instance=ExtResource("14_pdsj5")]
+position = Vector2(1916, -1905)
+
+[node name="groundUnf6" parent="clusters/cluster7" instance=ExtResource("13_hibaj")]
+position = Vector2(2894, -1688)
+
+[node name="groundUnf" parent="clusters/cluster7" instance=ExtResource("12_fevyy")]
+position = Vector2(3195, -1531)
+
+[node name="groundUnf7" parent="clusters/cluster7" instance=ExtResource("14_pdsj5")]
+position = Vector2(2529, -1447)
+
+[node name="cluster8" type="Node2D" parent="clusters"]
+position = Vector2(-5566, 1088)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster8"]
+position = Vector2(3146, -1740)
+
+[node name="treeA3" parent="clusters/cluster8" instance=ExtResource("11_b3802")]
+position = Vector2(3120, -2134)
+
+[node name="treeA" parent="clusters/cluster8" instance=ExtResource("11_b3802")]
+position = Vector2(3447, -2011)
+
+[node name="treeA4" parent="clusters/cluster8" instance=ExtResource("10_h1bgf")]
+position = Vector2(3465, -1052)
+
+[node name="treeA2" parent="clusters/cluster8" instance=ExtResource("10_h1bgf")]
+position = Vector2(3592, -1831)
+
+[node name="groundUnf4" parent="clusters/cluster8" instance=ExtResource("13_hibaj")]
+position = Vector2(3305, -1772)
+
+[node name="groundUnf5" parent="clusters/cluster8" instance=ExtResource("14_pdsj5")]
+position = Vector2(2101, -2197)
+
+[node name="groundUnf6" parent="clusters/cluster8" instance=ExtResource("13_hibaj")]
+position = Vector2(2561, -1926)
+
+[node name="groundUnf2" parent="clusters/cluster8" instance=ExtResource("12_fevyy")]
+position = Vector2(3890, -1347)
+
+[node name="groundUnf7" parent="clusters/cluster8" instance=ExtResource("14_pdsj5")]
+position = Vector2(3730, -1560)
+
+[node name="treeA5" parent="clusters/cluster8" instance=ExtResource("10_h1bgf")]
+position = Vector2(2431, -2339)
+
+[node name="treeA6" parent="clusters/cluster8" instance=ExtResource("10_h1bgf")]
+position = Vector2(2628, -2342)
+
+[node name="treeA7" parent="clusters/cluster8" instance=ExtResource("10_h1bgf")]
+position = Vector2(2512, -2442)
+
+[node name="cluster9" type="Node2D" parent="clusters"]
+position = Vector2(-8704, 1098)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster9"]
+visible = false
+position = Vector2(3111, -1704)
+
+[node name="Lakeruined" type="Sprite2D" parent="clusters/cluster9"]
+position = Vector2(3779, -2594)
+scale = Vector2(0.557, 0.557)
+texture = ExtResource("15_ee4r6")
+
+[node name="treeA3" parent="clusters/cluster9" instance=ExtResource("11_b3802")]
+position = Vector2(3474, -1934)
+
+[node name="treeA" parent="clusters/cluster9" instance=ExtResource("11_b3802")]
+position = Vector2(3539, -957)
+
+[node name="treeA4" parent="clusters/cluster9" instance=ExtResource("10_h1bgf")]
+position = Vector2(2957, -1906)
+
+[node name="treeA2" parent="clusters/cluster9" instance=ExtResource("10_h1bgf")]
+position = Vector2(3592, -1831)
+
+[node name="groundUnf4" parent="clusters/cluster9" instance=ExtResource("13_hibaj")]
+position = Vector2(3305, -1772)
+
+[node name="groundUnf5" parent="clusters/cluster9" instance=ExtResource("14_pdsj5")]
+position = Vector2(1906, -2313)
+
+[node name="groundUnf6" parent="clusters/cluster9" instance=ExtResource("13_hibaj")]
+position = Vector2(2024, -2056)
+
+[node name="groundUnf" parent="clusters/cluster9" instance=ExtResource("12_fevyy")]
+position = Vector2(2584, -2081)
+
+[node name="groundUnf2" parent="clusters/cluster9" instance=ExtResource("12_fevyy")]
+position = Vector2(3067, -1496)
+
+[node name="groundUnf7" parent="clusters/cluster9" instance=ExtResource("14_pdsj5")]
+position = Vector2(2652, -1673)
+
+[node name="treeA5" parent="clusters/cluster9" instance=ExtResource("10_h1bgf")]
+position = Vector2(2431, -2339)
+
+[node name="treeA6" parent="clusters/cluster9" instance=ExtResource("10_h1bgf")]
+position = Vector2(2628, -2342)
+
+[node name="treeA7" parent="clusters/cluster9" instance=ExtResource("10_h1bgf")]
+position = Vector2(2512, -2442)
+
+[node name="Sprite2D" type="Sprite2D" parent="clusters/cluster9"]
+
+[node name="treeA8" parent="clusters/cluster9" instance=ExtResource("11_b3802")]
+position = Vector2(4741, -2611)
+
+[node name="treeA9" parent="clusters/cluster9" instance=ExtResource("11_b3802")]
+position = Vector2(4563, -2430)
+
+[node name="treeA10" parent="clusters/cluster9" instance=ExtResource("11_b3802")]
+position = Vector2(4813, -2459)
+
+[node name="cluster10" type="Node2D" parent="clusters"]
+position = Vector2(-4610, -9)
+
+[node name="Marker2D" type="Marker2D" parent="clusters/cluster10"]
+position = Vector2(3224, -1871)
+
+[node name="treeA3" parent="clusters/cluster10" instance=ExtResource("11_b3802")]
+position = Vector2(3892, -1967)
+
+[node name="treeA" parent="clusters/cluster10" instance=ExtResource("11_b3802")]
+position = Vector2(3539, -957)
+
+[node name="treeA4" parent="clusters/cluster10" instance=ExtResource("10_h1bgf")]
+position = Vector2(2957, -1906)
+
+[node name="treeA2" parent="clusters/cluster10" instance=ExtResource("10_h1bgf")]
+position = Vector2(3686, -2128)
+
+[node name="groundUnf4" parent="clusters/cluster10" instance=ExtResource("13_hibaj")]
+position = Vector2(3532, -1996)
+
+[node name="groundUnf5" parent="clusters/cluster10" instance=ExtResource("14_pdsj5")]
+position = Vector2(2129, -2112)
+
+[node name="groundUnf6" parent="clusters/cluster10" instance=ExtResource("13_hibaj")]
+position = Vector2(2678, -1513)
+
+[node name="groundUnf" parent="clusters/cluster10" instance=ExtResource("12_fevyy")]
+position = Vector2(3277, -2209)
+
+[node name="groundUnf7" parent="clusters/cluster10" instance=ExtResource("14_pdsj5")]
+position = Vector2(3872, -1655)
+
+[node name="treeA5" parent="clusters/cluster10" instance=ExtResource("10_h1bgf")]
+position = Vector2(3247, -2410)
+
+[node name="treeA6" parent="clusters/cluster10" instance=ExtResource("10_h1bgf")]
+position = Vector2(2704, -1714)
+
+[node name="treeA7" parent="clusters/cluster10" instance=ExtResource("10_h1bgf")]
+position = Vector2(3106, -2427)
+
+[node name="treeA8" parent="clusters/cluster10" instance=ExtResource("11_b3802")]
+position = Vector2(2615, -1939)
+
+[node name="Hud" parent="." instance=ExtResource("4_kry3j")]
+
+[node name="ysorting" type="Node2D" parent="."]
+y_sort_enabled = true
+position = Vector2(-1850, 2460)
+
+[node name="house" parent="ysorting" instance=ExtResource("12_k12tt")]
+position = Vector2(3654, 570)
+scale = Vector2(-1, 1)
+
+[node name="Colliders" type="Node" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1724, 3167)
+scale = Vector2(3, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D"]
+scale = Vector2(3, 1)
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1340.0001, 3018.0002)
+rotation = 1.5865043
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D2"]
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Colliders"]
+position = Vector2(1727, 2875)
+scale = Vector2(3, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D3"]
+scale = Vector2(3, 1)
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Colliders"]
+position = Vector2(2111, 3021)
+rotation = 1.5865043
+scale = Vector2(3.5, 1)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colliders/StaticBody2D4"]
+shape = SubResource("RectangleShape2D_8gbba")
+
+[node name="Test_Timer" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+z_index = 10
+z_as_relative = false
+position = Vector2(1928, 2500)
+emitting = false
+amount = 400
+texture = ExtResource("5_kry3j")
+lifetime = 1.5
+one_shot = true
+explosiveness = 0.6
+randomness = 0.25
+process_material = SubResource("ParticleProcessMaterial_hptm8")
+
+[node name="GameOverEffect" type="CanvasLayer" parent="."]
+script = ExtResource("6_6bp64")
+
+[node name="ColorRect" type="ColorRect" parent="GameOverEffect"]
+material = SubResource("ShaderMaterial_6bp64")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="collisions" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="collisions"]
+position = Vector2(1087, 4547)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D"]
+position = Vector2(-230, 138)
+shape = SubResource("WorldBoundaryShape2D_wsu2k")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="collisions"]
+position = Vector2(-7074, -3394)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D2"]
+shape = SubResource("WorldBoundaryShape2D_k12tt")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="collisions"]
+position = Vector2(2071, -590)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D3"]
+shape = SubResource("WorldBoundaryShape2D_h1bgf")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="collisions"]
+position = Vector2(-2713, 3201)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D4"]
+shape = SubResource("WorldBoundaryShape2D_b3802")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="collisions"]
+position = Vector2(-1911, 3620)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D5"]
+rotation = -1.0680983
+shape = SubResource("CapsuleShape2D_wsu2k")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="collisions/StaticBody2D5"]
+position = Vector2(50.000008, 103.000015)
+rotation = -1.0680983
+shape = SubResource("CapsuleShape2D_wsu2k")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="collisions/StaticBody2D5"]
+position = Vector2(-165.00002, -27.000004)
+rotation = -1.0680983
+shape = SubResource("CapsuleShape2D_wsu2k")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="collisions"]
+position = Vector2(3247, 699)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/StaticBody2D6"]
+position = Vector2(-67, 46)
+shape = SubResource("ConvexPolygonShape2D_wsu2k")
+
+[node name="stuff" type="StaticBody2D" parent="collisions"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(2549, 3173)
+shape = SubResource("CapsuleShape2D_k12tt")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-786, 3717)
+rotation = 1.0398222
+shape = SubResource("CapsuleShape2D_h1bgf")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(1859.9999, 3738.0002)
+rotation = -1.0186052
+shape = SubResource("CapsuleShape2D_b3802")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(1833, 3568)
+shape = SubResource("CircleShape2D_fevyy")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(961.0924, 4581.7705)
+rotation = 0.49786487
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_hibaj")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-7644.9995, -1901.9998)
+rotation = -1.1293908
+shape = SubResource("CapsuleShape2D_fevyy")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-32.999996, 4079.0002)
+rotation = -1.5295188
+shape = SubResource("CapsuleShape2D_hibaj")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(628, 4411)
+rotation = -1.0394689
+shape = SubResource("CapsuleShape2D_pdsj5")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-5265, -1527)
+rotation = -1.1475456
+shape = SubResource("CapsuleShape2D_ee4r6")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-5911.888, -1638.9567)
+rotation = 0.92983454
+shape = SubResource("RectangleShape2D_gt3je")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-4757, -1158)
+shape = SubResource("CircleShape2D_3pmx8")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-4459, -1622)
+rotation = -1.1088938
+shape = SubResource("CapsuleShape2D_u50mg")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(-5089, -984)
+rotation = -1.1591212
+shape = SubResource("CapsuleShape2D_cbgmd")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(1779, 2952)
+scale = Vector2(1.187149, 1.187149)
+shape = SubResource("CircleShape2D_h1bgf")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(3598, 1026.0001)
+scale = Vector2(1.187149, 1.187149)
+shape = SubResource("CircleShape2D_h1bgf")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="collisions/stuff"]
+position = Vector2(2367, 1201)
+scale = Vector2(1.187149, 1.187149)
+shape = SubResource("CircleShape2D_h1bgf")
+
+[node name="TriggerSecondWave" type="Area2D" parent="."]
+scale = Vector2(100, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerSecondWave"]
+position = Vector2(11.95, 18.01)
+shape = SubResource("CircleShape2D_k12tt")
+
+[node name="TriggerThirdWave" type="Area2D" parent="."]
+position = Vector2(-3147, -2324)
+scale = Vector2(100, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerThirdWave"]
+position = Vector2(11.95, 18.01)
+shape = SubResource("CircleShape2D_k12tt")
+
+[node name="TriggerThirdWave2" type="Area2D" parent="."]
+position = Vector2(-2952, -3701.9998)
+scale = Vector2(100, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerThirdWave2"]
+position = Vector2(11.95, 18.01)
+shape = SubResource("CircleShape2D_k12tt")
+
+[node name="TriggerBoss" type="Area2D" parent="."]
+position = Vector2(-5000, -3500)
+scale = Vector2(60, 60)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerBoss"]
+shape = SubResource("CircleShape2D_k12tt")
+
+[node name="player" parent="." instance=ExtResource("4_jjvhh")]
+z_index = 1
+position = Vector2(1658, 2997)
+damage = 2
+knockback_power = 2505
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+
+[node name="Enemy" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(1189, 35)
+
+[node name="Enemy2" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(763, -382)
+
+[node name="Enemy3" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(243, -997)
+
+[node name="Enemy4" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-824, -1783)
+
+[node name="Enemy5" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-2503, -2140)
+
+[node name="Enemy6" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-4077, -3743)
+
+[node name="Enemy7" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-5421, -4118)
+
+[node name="Enemy8" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-8747, -1783)
+
+[node name="Enemy9" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-8080, -1929)
+
+[node name="Enemy10" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-6391, -999)
+
+[node name="Enemy11" parent="." instance=ExtResource("8_344ge")]
+position = Vector2(-5784, -2379)
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+volume_db = -18.0
+
+[node name="MusicManager" type="Node" parent="."]
+script = ExtResource("18_b3802")
+
+[connection signal="timeout" from="Test_Timer" to="." method="_on_test_timer_timeout"]
+[connection signal="body_entered" from="TriggerSecondWave" to="." method="_on_trigger_second_wave_body_entered"]
+[connection signal="body_entered" from="TriggerThirdWave" to="." method="_on_trigger_third_wave_body_entered"]
+[connection signal="body_entered" from="TriggerThirdWave2" to="." method="_on_trigger_third_wave_2_body_entered"]
+[connection signal="body_entered" from="TriggerBoss" to="." method="_on_trigger_boss_body_entered"]
+[connection signal="died" from="player" to="." method="_on_player_died"]
+[connection signal="health_change" from="player" to="Hud" method="_on_player_health_change"]
+[connection signal="revived" from="player" to="." method="_on_player_revived"]

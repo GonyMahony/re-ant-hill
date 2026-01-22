@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dfvp8kp0f5lsv"
+path="res://.godot/imported/Disasterpeace - Paradise Marsh - 05 The Airwaves of This Place.wav-3e8be8c5d08d21916d1487804365e946.sample"
+
+[deps]
+
+source_file="res://assets/Music/Disasterpeace - Paradise Marsh/wav/Disasterpeace - Paradise Marsh - 05 The Airwaves of This Place.wav"
+dest_files=["res://.godot/imported/Disasterpeace - Paradise Marsh - 05 The Airwaves of This Place.wav-3e8be8c5d08d21916d1487804365e946.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

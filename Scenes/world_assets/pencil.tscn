@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://nnduxr54u5jn"]
+
+[ext_resource type="Texture2D" uid="uid://b8gfe2nkgnbr4" path="res://assets/world/assets.png" id="1_syblx"]
+
+[node name="pencil" type="Node2D"]
+y_sort_enabled = true
+
+[node name="a" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(-210, 113)
+texture = ExtResource("1_syblx")
+region_enabled = true
+region_rect = Rect2(912.55, 1718.697, 468.0561, 290.01172)

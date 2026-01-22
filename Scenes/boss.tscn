@@ -1,0 +1,1008 @@
+[gd_scene load_steps=17 format=3 uid="uid://b7swptqem62m"]
+
+[ext_resource type="Texture2D" uid="uid://cuvf0la48ysia" path="res://assets/character/things.png" id="1_0154r"]
+[ext_resource type="Script" uid="uid://b4a8yj4obpblq" path="res://Scripts/boss.gd" id="1_wwfse"]
+[ext_resource type="PackedScene" uid="uid://digcmkxhq18uu" path="res://Scenes/boss_bar.tscn" id="3_cxrok"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mh6p8"]
+radius = 44.0
+height = 234.0
+
+[sub_resource type="Animation" id="Animation_cxrok"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("jelly/a_tent/a:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("jelly/a_tent/a2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("jelly/b_tent/a:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("jelly/b_tent/a2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("jelly/c_tent/a:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("jelly/c_tent/a2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("jelly/d_tent/a:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("jelly/d_tent/a2:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("jelly/head:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("jelly/glicth/a/a:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("jelly/glicth/a/a2:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("jelly/glicth/b/a:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("jelly/glicth/b/a2:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("jelly:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("jelly/head:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("jelly/head2:visible")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("jelly/head3:visible")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("jelly/a_tent:position")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("jelly/b_tent:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("jelly/c_tent:position")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("jelly/d_tent:position")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("jelly:modulate")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("jelly:scale")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("jelly:rotation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_0154r"]
+resource_name = "bayblade"
+length = 0.50000334
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("jelly/head:visible")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("jelly/head2:visible")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.20000002, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("jelly/head3:visible")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("jelly/a_tent:position")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.3, 0.43333337),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(63, 41), Vector2(156, 39), Vector2(187, -22)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("jelly/b_tent:position")
+tracks/4/interp = 0
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.3, 0.43333337),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(110, -14), Vector2(156, -36), Vector2(-69, -66)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("jelly/c_tent:position")
+tracks/5/interp = 0
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.3, 0.43333337),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(45, -60), Vector2(-176, -42), Vector2(-82, -3)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("jelly/d_tent:position")
+tracks/6/interp = 0
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.3, 0.43333337),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-253, 37), Vector2(-158, 76), Vector2(-104, 82)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("jelly/glicth/a/a:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.06666667, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("jelly/glicth/a/a2:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.06666667, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("jelly/glicth/b/a:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.06666667, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("jelly/glicth/b/a2:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.06666667, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("jelly:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_n725y"]
+resource_name = "death"
+length = 0.66667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("jelly:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333333, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.63863236, 0.34728226, 0.33696896, 1), Color(0.63863236, 0.3472823, 0.33696896, 1), Color(0.6392157, 0.34901962, 0.3372549, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("jelly:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.13333334, 0.6666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.2, 0.2)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("jelly:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 6.2831855]
+}
+
+[sub_resource type="Animation" id="Animation_ukjjc"]
+resource_name = "hit"
+length = 0.06667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("jelly:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.555693, 0.5404803, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("jelly:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_wwfse"]
+resource_name = "idle"
+length = 0.66667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("jelly/a_tent/a:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("jelly/a_tent/a2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("jelly/b_tent/a:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("jelly/b_tent/a2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("jelly/c_tent/a:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("jelly/c_tent/a2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("jelly/d_tent/a:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("jelly/d_tent/a2:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("jelly/head:position")
+tracks/8/interp = 0
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.13333334, 0.4666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-3, 0), Vector2(-7, -18)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("jelly/glicth/a/a:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.13333334, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("jelly/glicth/a/a2:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.13333334, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("jelly/glicth/b/a:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.13333336, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("jelly/glicth/b/a2:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.13333336, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("jelly:position")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 38)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("jelly:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("jelly:scale")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("jelly:rotation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ukjjc"]
+_data = {
+&"RESET": SubResource("Animation_cxrok"),
+&"bayblade": SubResource("Animation_0154r"),
+&"death": SubResource("Animation_n725y"),
+&"hit": SubResource("Animation_ukjjc"),
+&"idle": SubResource("Animation_wwfse")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0154r"]
+radius = 189.0
+height = 568.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cxrok"]
+radius = 97.99999
+height = 320.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ukjjc"]
+radius = 82.0
+height = 256.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n725y"]
+radius = 160.0
+height = 424.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ukjjc"]
+radius = 69.00725
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cxrok"]
+radius = 28.480356
+
+[node name="Boss" type="CharacterBody2D"]
+script = ExtResource("1_wwfse")
+metadata/_edit_vertical_guides_ = [-749.0]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-10, -20)
+rotation = 1.5707964
+scale = Vector2(0.01, 0.01)
+shape = SubResource("CapsuleShape2D_mh6p8")
+
+[node name="jelly" type="Node2D" parent="."]
+
+[node name="a_tent" type="Node2D" parent="jelly"]
+
+[node name="a" type="Sprite2D" parent="jelly/a_tent"]
+position = Vector2(-169, 108)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(576.33594, 359.36368, 220.42712, 202.99918)
+
+[node name="a2" type="Sprite2D" parent="jelly/a_tent"]
+visible = false
+position = Vector2(-173, 142)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(576.33594, 600.0001, 220.42712, 225.00006)
+
+[node name="b_tent" type="Node2D" parent="jelly"]
+
+[node name="a" type="Sprite2D" parent="jelly/b_tent"]
+position = Vector2(-93, 275)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(875.7936, 562.66125, 189.25623, 414.82904)
+
+[node name="a2" type="Sprite2D" parent="jelly/b_tent"]
+visible = false
+position = Vector2(-61, 265)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1085.1277, 562.66125, 143.43286, 414.82904)
+
+[node name="c_tent" type="Node2D" parent="jelly"]
+
+[node name="a" type="Sprite2D" parent="jelly/c_tent"]
+position = Vector2(71, 249)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1378.043, 644.00006, 132.23145, 385.27728)
+
+[node name="a2" type="Sprite2D" parent="jelly/c_tent"]
+visible = false
+position = Vector2(134, 210)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1522.2389, 644.00006, 247.93396, 308.2879)
+
+[node name="d_tent" type="Node2D" parent="jelly"]
+
+[node name="a" type="Sprite2D" parent="jelly/d_tent"]
+position = Vector2(193, 57)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1446.9376, 71.550125, 226.07751, 234.27367)
+
+[node name="a2" type="Sprite2D" parent="jelly/d_tent"]
+visible = false
+position = Vector2(211, 87)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1446.9376, 329.06165, 283.9303, 150.26294)
+
+[node name="head" type="Sprite2D" parent="jelly"]
+z_index = 1
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(840.6663, 121.85147, 428.76044, 251.53183)
+
+[node name="head2" type="Sprite2D" parent="jelly"]
+z_index = 1
+position = Vector2(-7, -18)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(2076.536, 121.85147, 353.469, 251.53183)
+
+[node name="head3" type="Sprite2D" parent="jelly"]
+z_index = 1
+position = Vector2(-19, -18)
+scale = Vector2(-1, 1)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(2076.536, 121.85147, 353.469, 251.53183)
+
+[node name="glicth" type="Node2D" parent="jelly"]
+
+[node name="a" type="Node2D" parent="jelly/glicth"]
+
+[node name="a" type="Sprite2D" parent="jelly/glicth/a"]
+position = Vector2(180, -114)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1265.4618, 67.10531, 117.55994, 87.70339)
+
+[node name="a2" type="Sprite2D" parent="jelly/glicth/a"]
+visible = false
+position = Vector2(188, -119)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1277.8135, 195.07668, 129.22266, 78.83977)
+
+[node name="b" type="Node2D" parent="jelly/glicth"]
+
+[node name="a" type="Sprite2D" parent="jelly/glicth/b"]
+position = Vector2(-244, -52)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1244.4949, 342.97247, 115.15283, 101.60535)
+
+[node name="a2" type="Sprite2D" parent="jelly/glicth/b"]
+visible = false
+position = Vector2(-244, -48)
+texture = ExtResource("1_0154r")
+region_enabled = true
+region_rect = Rect2(1263.3164, 468.87268, 120.019775, 70.82434)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ukjjc")
+}
+
+[node name="Attack_Timer" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="Cooldown_Timer" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="ChainsawDamageField" type="Area2D" parent="."]
+visible = false
+position = Vector2(0, 250)
+
+[node name="CollisionBoxBeyblade" type="CollisionShape2D" parent="ChainsawDamageField"]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_0154r")
+
+[node name="BossHitBox" type="Area2D" parent="."]
+position = Vector2(-2, 61)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(196, 55)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_cxrok")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-160, 83)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_ukjjc")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-1, 197)
+shape = SubResource("CapsuleShape2D_n725y")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-70, 109)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(70, 111)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-79, 229)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(60, 236)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-8, 168)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-175, 81)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(179, 67)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="BossHitBox"]
+position = Vector2(-3, 61)
+shape = SubResource("CircleShape2D_ukjjc")
+
+[node name="death_timer" type="Timer" parent="."]
+one_shot = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="BossBar" parent="CanvasLayer" instance=ExtResource("3_cxrok")]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -311.0
+offset_top = -78.0
+offset_right = 311.0
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_top = -182.0
+offset_right = 316.0
+offset_bottom = -85.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/normal_font_size = 70
+text = "Tentaculus"
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+volume_db = 10.0
+
+[node name="HurtTimer" type="Timer" parent="."]
+wait_time = 0.2
+one_shot = true
+
+[node name="BossHurtBox" type="Area2D" parent="."]
+position = Vector2(0, 12)
+scale = Vector2(1.3575419, 1.5227273)
+
+[node name="HitBoxShape" type="CollisionShape2D" parent="BossHurtBox"]
+scale = Vector2(5.479, 4.442)
+shape = SubResource("CircleShape2D_cxrok")
+
+[connection signal="timeout" from="Attack_Timer" to="." method="_on_attack_timer_timeout"]
+[connection signal="timeout" from="Cooldown_Timer" to="." method="_on_cooldown_timer_timeout"]
+[connection signal="timeout" from="death_timer" to="." method="_on_death_timer_timeout"]
+[connection signal="timeout" from="HurtTimer" to="." method="_on_hurt_timer_timeout"]
+[connection signal="area_entered" from="BossHurtBox" to="." method="_on_boss_hurt_box_area_entered"]
